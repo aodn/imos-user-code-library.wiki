@@ -19,3 +19,23 @@ For users who are already familiar with IMOS facilities and datasets, IMOS NetCD
 Once a NetCDF file has been chosen to work with (See [http://portalhelp.aodn.org.au/Portal2_help/?q=node/112](http://portalhelp.aodn.org.au/Portal2_help/?q=node/112)),  the user needs to go to the 'OPeNDAP Dataset Access Form' page. The 'Data URL' located just above the 'Global Attributes' field is the URL which needs to be replaced in the examples which we'll present in the following sections.
 
 The NetCDF file can also be downloaded to the user’s local machine using the HTTP Server option on the THREDDS options page. In this case, the user has to replace the 'Data URL' variable with the local address of the NetCDF file when using ncParse in the following examples.
+
+# 2. General Features of the IMOS user code library
+The first step consists in parsing a NetCDF file, whether this file is available locally or remotely on an OPeNDAP server.
+
+
+Type in your MATLAB command window:
+`		file_URL = 'http://thredds.aodn.org.au/thredds/dodsC/IMOS/eMII/demos/SOOP/SOOP-TMV/VLST_Spirit-of-Tasmania-1/transect/2011/07/IMOS_SOOP-TMV_TSB_20110709T092744Z_VLST_FV02_transect-D2M_END-20110709T203700Z.nc' ;
+		dataset = ncParse(file_URL) ;`
+
+## 2.1 Output structure
+ncParse provides a Matlab structure with 2 fields variables and metadata. Metadata contains the NetCDF global attributes while variables contains the variable attributes and their values...
+
+
+
+## 2.2 Discover Metadata
+In order to see all the global attributes available, type in your command window:
+
+## 2.3 Discover Variables
+
+## 2.4 Discover Dimensions
