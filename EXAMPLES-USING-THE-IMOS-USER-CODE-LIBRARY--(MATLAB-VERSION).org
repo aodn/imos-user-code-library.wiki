@@ -153,3 +153,99 @@ In the example below, we demonstrate how to use the ncParse function to plot all
 To paste the code in your MATLAB environment, please copy it from :
 [[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/aatams.m ][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/aatams.m ]]
 [[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/aatams.jpg]]
+/Example of a Temperature Profile Time-series from AATAMS data/
+
+**  3.2 ABOS – Deep Water Mooring
+*** 3.2.1 Southern Ocean Time-series -  non QC'd data
+The Southern Ocean Time Series (SOTS) sub-facility provides high temporal resolution observations in sub-Antarctic waters. Observations are broad and include measurements of physical, chemical and biogeochemical parameters from multiple deep-water moorings.
+
+NetCDF files can be found at :
+[[http://thredds.aodn.org.au/thredds/catalog/IMOS/ABOS/SOTS/catalog.html ][http://thredds.aodn.org.au/thredds/catalog/IMOS/ABOS/SOTS/catalog.html ]]
+In the example below, the ncParse function is used to extract temperature data from a Pulse mooring instrument and then produce a temperature time series plot.
+
+To paste the code in your MATLAB environment, please copy it from :
+[[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/abos.m ][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/abos.m ]]
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/abos.jpg]]
+
+** 3.3 ACORN – Ocean Radar - non QC'd data
+The Australian Coastal Ocean Radar Network (ACORN) facility comprises a coordinated network of HF radars delivering real-time, non-quality controlled and delayed-mode, quality controlled surface current data into a national archive.
+
+
+NetCDF files can be found at :
+[[http://thredds.aodn.org.au/thredds/catalog/IMOS/ACORN/catalog.html ][http://thredds.aodn.org.au/thredds/catalog/IMOS/ACORN/catalog.html ]]
+Monthly aggregated files are also available in the following folders:
+monthly_gridded_1h-avg-current-map_QC
+monthly_gridded_1h-avg-current-map_non-QC
+
+In the example below, we demonstrate how to use the ncParse function to plot  velocity data for one time value only in a latitude / longitude grid.
+
+To paste the code in your MATLAB environment, please copy it from :
+[[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/acorn.m][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/acorn.m]]
+
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/acorn.jpg]]
+/Example of a Sea Water Speed gridded data with a Velocity Field from ACORN data/
+
+** 3.4 ANFOG – Ocean Gliders - QC'd good data
+The Australian National Facility for Ocean Gliders (ANFOG), with IMOS/NCRIS funding, deploys a fleet of eight gliders around Australia.
+
+NetCDF files can be found at :
+[[http://thredds.aodn.org.au/thredds/catalog/IMOS/ANFOG/seaglider/catalog.html ][http://thredds.aodn.org.au/thredds/catalog/IMOS/ANFOG/seaglider/catalog.html ]]
+In the example below, we demonstrate how to use the ncParse function to plot  salinity data as well as depth data in a same graph. Only the data points with a Quality Control flag greater than 1 (which means 'good data' , please refers to IMOS NetCDF User Manual for a description of the Quality Control, available at [[http://imos.org.au/facility_manuals.html][http://imos.org.au/facility_manuals.html]])
+
+To paste the code in your MATLAB environment, please copy it from :
+[[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/anfog.m][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/anfog.m]]
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/anfog.jpg]]
+/Example of Sea Water Time-series taken during a SeaGlider Dive. Filtered to plot good data only/
+
+
+** 3.5 ANMN – National Mooring Network - QC'd good data
+The Australian National Mooring Network Facility is a series of national reference stations and regional moorings designed to monitor particular oceanographic phenomena in Australian coastal ocean waters.
+
+
+NetCDF files can be found at :
+[[http://thredds.aodn.org.au/thredds/catalog/IMOS/ANMN/catalog.html ][http://thredds.aodn.org.au/thredds/catalog/IMOS/ANMN/catalog.html ]]
+In the example below, we demonstrate how to use the ncParse function to plot the U current variable measured with an ADCP instrument (in Western Australia).
+
+To paste the code in your MATLAB environment, please copy it from :
+[[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/anmn_adcp.m ][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/anmn_adcp.m ]]
+
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/anmn_adcp.jpg]]
+/Example of a Sea Water Velocity plot from ADCP data/
+
+** 3.6 AUV – Autonomous Underwater Vehicle - non QC'd data
+The IMOS Autonomous Underwater Vehicle (AUV) Facility operates an ocean going AUV called Sirius capable of undertaking high resolution, geo-referenced survey work.
+
+NetCDF files can be found at :
+[[http://thredds.aodn.org.au/thredds/catalog/IMOS/AUV/catalog.html ][http://thredds.aodn.org.au/thredds/catalog/IMOS/AUV/catalog.html ]]
+In the example below, the ncParse function is used to extract depth, temperature, and time data and then produce a multiple time-series plot showing the variation of water temperature with depth and time during the robot’s dive. 
+
+To paste the code in your MATLAB environment, please copy it from :
+[[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/auv.m][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/auv.m]]
+
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/auv.jpg]]
+/Example of a Temperature Time-series plot during an AUV dive/
+
+** 3.7 Argo – Argo Floats Program - non QC'd data
+Argo floats have revolutionised our understanding of the broad scale structure of the oceans to 2000 m depth. In the past 10 years more high resolution hydrographic profiles have been provided by Argo floats then from the rest of the observing system put together. Each Argo float is identified by a unique identification number called a WMO ID.
+
+
+NetCDF files can be found at : 
+[[http://thredds.aodn.org.au/thredds/catalog/IMOS/Argo/aggregated_datasets/catalog.html  ][http://thredds.aodn.org.au/thredds/catalog/IMOS/Argo/aggregated_datasets/catalog.html  ]]
+In the examples below, we demonstrate how to use the ncParse function to plot Argo data from an aggregated file ( One file per year per basin : Atlantic, Indian, Pacific North, Pacific South). All the surface locations of all the Argo floats are plotted, as well as one temperature profile only.
+
+*** 3.7.1 Example 1
+To paste the code in your MATLAB environment, please copy it from :
+[[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/argo1.m ][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/argo1.m ]]
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/Argo1.jpg]]
+/Example of all Profile Locations of Argo Floats/
+
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/Argo2.jpg]]
+/Example of a Sea Water Temperature profile from an Argo float/
+
+
+*** 3.7.2 Example 2
+
+To paste the code in your MATLAB environment, please copy it from :
+[[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/argo2.m ][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/argo2.m ]]
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/Argo3.jpg]]
+/Example of a Sea Water Temperature Time-series profile from an Argo float with its location over time/
