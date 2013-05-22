@@ -249,3 +249,31 @@ To paste the code in your MATLAB environment, please copy it from :
 [[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/argo2.m ][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/argo2.m ]]
 [[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/Argo3.jpg]]
 /Example of a Sea Water Temperature Time-series profile from an Argo float with its location over time/
+
+** 3.8 FAIMMS – Wireless Sensor Networks - QC'd good data
+The IMOS Facility for Intelligent Monitoring of Marine Systems is a sensor network established in the Great Barrier Reef off the coast of Queensland, Australia. A 'sensor network' is an array of small, wirelessly interconnected sensors that collectively stream sensor data to a central data aggregation point. Sensor networks can be used to provide spatially dense bio-physical measurements in real-time. 
+
+NetCDF files can be found at : 
+[[http://thredds.aodn.org.au/thredds/catalog/IMOS/FAIMMS/catalog.html  ][http://thredds.aodn.org.au/thredds/catalog/IMOS/FAIMMS/catalog.html  ]]
+In the example below, we demonstrate how to use the ncParse function to plot a temperature time-series. Only data points which have a flag value equal to 1 are used (which means 'good data', please refers to IMOS NetCDF User Manual for a description of the Quality Control, available at [[http://imos.org.au/facility_manuals.html][http://imos.org.au/facility_manuals.html]]).
+
+To paste the code in your MATLAB environment, please copy it from :
+[[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/faimms.m][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/faimms.m]]
+
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/faimms.jpg]]
+/Example of a Sea Water Temperature at 5m depth on the Great Barrier Reaf from FAIMMS data/
+
+** 3.9 SOOP – Ship Of Opportunities
+*** 3.9.1 XBT - expandable bathythermographs - QC'd data
+IMOS Ship of Opportunity Underway Expandable Bathythermographs (XBT) group is a research and data collection project working within the IMOS Ship of Opportunity Multi-Disciplinary Underway Network sub-facility. 
+
+NetCDF files can be found at :
+[[http://thredds.aodn.org.au/thredds/catalog/IMOS/SOOP/SOOP-XBT/catalog.html  ][http://thredds.aodn.org.au/thredds/catalog/IMOS/SOOP/SOOP-XBT/catalog.html  ]]
+In the example below, we demonstrate how to use the ncParse function to plot a XBT temperature profile. 
+
+To paste the code in your MATLAB environment, please copy it from :
+[[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/soop_xbt.m ][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/soop_xbt.m ]]
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/soop_xbt2.jpg]]
+/Example of Sea Water Temperature Profile from XBT data/
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/soop_xbt1.jpg]]
+/Example of Sea Water Temperature Time-series Profile from XBT data with the profiles' location/
