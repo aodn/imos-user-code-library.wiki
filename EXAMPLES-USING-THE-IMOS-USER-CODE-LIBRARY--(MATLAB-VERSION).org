@@ -153,8 +153,11 @@ In the example below, we demonstrate how to use the ncParse function to plot all
 
 To paste the code in your MATLAB environment, please copy it from :
 [[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/aatams.m][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/aatams.m]]
-[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/aatams.jpg]]
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/aatams2.jpg]]
 /Example of a Temperature Profile Time-series from AATAMS data/
+
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/aatams1.jpg]]
+Example of a Temperature profile from AATAMS data
 
 **  3.2 ABOS – Deep Water Mooring
 *** 3.2.1 Southern Ocean Time-series -  non QC'd data
