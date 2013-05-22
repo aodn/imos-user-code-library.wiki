@@ -36,6 +36,9 @@ ncParse provides a Matlab structure with 2 fields variables and metadata. Metada
 ## 2.2 Discover Metadata
 In order to see all the global attributes available, type in your command window:
 
+`		 metadata: [1x1 struct]
+		 variables: [1x1 struct]
+		 dimensions: [1x1 struct]`
 ## 2.3 Discover Variables
 
 ## 2.4 Discover Dimensions
