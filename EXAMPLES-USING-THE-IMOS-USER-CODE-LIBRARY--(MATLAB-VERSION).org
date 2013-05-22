@@ -277,3 +277,57 @@ To paste the code in your MATLAB environment, please copy it from :
 /Example of Sea Water Temperature Profile from XBT data/
 [[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/soop_xbt1.jpg]]
 /Example of Sea Water Temperature Time-series Profile from XBT data with the profiles' location/
+
+*** 3.9.2 Sea Surface Temperature sub-facility – Bureau of Meteorology QC
+The Sea Surface Temperature (SST) sub-facility aims to enable accurate, quality controlled, SST data to be supplied in near real-time (within 24 hours) from SOOPs and research vessels in the Australian region. 
+
+NetCDF files can be found at :
+[[http://thredds.aodn.org.au/thredds/catalog/IMOS/SOOP/SOOP-SST/catalog.html  ][http://thredds.aodn.org.au/thredds/catalog/IMOS/SOOP/SOOP-SST/catalog.html  ]]
+In the example below, we demonstrate how to use the ncParse function to plot a SOOP SST transect, by selecting only data which 'have passed all tests' according to BoM QC specifications. 
+
+To paste the code in your MATLAB environment, please copy it from :
+[[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/soop_sst.m ][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/soop_sst.m ]]
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/soop_sst.jpg]]
+/Example of SOOP SST transect/
+
+** 3.10 SRS – Satellite Remote Sensing 
+*** 3.10.1 Bio-Optical database – Pigment data 
+The bio-optical data base underpins the assessment of ocean colour products in the Australian region (e.g. chlorophyll a concentrations, phytoplankton species composition and primary production). 
+
+NetCDF files can be found at : 
+[[http://thredds.aodn.org.au/thredds/catalog/IMOS/SRS/BioOptical/catalog.html ][http://thredds.aodn.org.au/thredds/catalog/IMOS/SRS/BioOptical/catalog.html ]]
+In the example below, we demonstrate how to use the ncParse function to plot   a Chlorophyll-a  profile (High Performance Liquid Chromatography of pigments in discrete sea-water samples)
+
+To paste the code in your MATLAB environment, please copy it from :
+[[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_BioOptical_pigment.m ][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_BioOptical_pigment.m ]]
+
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_BioOptical_pigment.jpg]]
+/Example of Pigment Data Profile from the BioOptical database dataset/
+
+*** 3.10.2 Bio-Optical database – Absorption data 
+The bio-optical data base underpins the assessment of ocean colour products in the Australian region (e.g. chlorophyll a concentrations, phytoplankton species composition and primary production). 
+
+NetCDF files can be found at : 
+[[http://thredds.aodn.org.au/thredds/catalog/IMOS/SRS/BioOptical/catalog.html ][http://thredds.aodn.org.au/thredds/catalog/IMOS/SRS/BioOptical/catalog.html ]]
+In the example below, we demonstrate how to use the ncParse function to plot (1) the variation of Absorption coefficients of CDOM (gilvin) in discrete sea-water samples at different wavelengths and (2) the variation of absorption coefficients of CDOM at different wavelengths and different depths. 
+
+To paste the code in your MATLAB environment, please copy it from :
+[[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_BioOptical_absorption.m][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_BioOptical_absorption.m]]
+
+
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_BioOptical_absorption1.jpg]]
+/Example of Absorption Data plot from the BioOptical database dataset/
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_BioOptical_absorption2.jpg]]
+/Example of Absorption Data at different depth from the BioOptical database dataset/
+
+*** 3.10.3 GHRSST – L3P mosaic – Geographic subset
+Please refer to the SRS product Help page : [[http://portalhelp.aodn.org.au/Portal2_help/?q=node/149][http://portalhelp.aodn.org.au/Portal2_help/?q=node/149]]
+
+NetCDF files can be found at : 
+[[http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/GHRSST-SSTsubskin/ ][http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/GHRSST-SSTsubskin/ ]]
+In the example below, we demonstrate how to use the ncParse function to plot the Sea Surface Temperature from a gridded data product, and how to subset it using a geographic box centered on the Great Barrier Reef.
+
+To paste the code in your MATLAB environment, please copy it from :
+[[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3p.m][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3p.m]]
+[[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_l3p.jpg]]
+/Example of Sea Surface Temperature plot from a L3P product centered on the GBR/
