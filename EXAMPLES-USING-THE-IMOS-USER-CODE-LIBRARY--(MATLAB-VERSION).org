@@ -12,7 +12,7 @@ A tertiary toolbox, nctooblox,  needs to be installed. Please follow the descrip
 
 ** 1.2 Finding an IMOS NetCDF File
 In order to find a dataset you are interested in, please refer to the portal help:
-[[http://portalhelp.aodn.org.au/Portal2_help/ ][http://portalhelp.aodn.org.au/Portal2_help/]]A HOWTO has been written to help any user in his way to find an IMOS NetCDF file.
+[[http://portalhelp.aodn.org.au/Portal2_help/][http://portalhelp.aodn.org.au/Portal2_help/]]A HOWTO has been written to help any user in his way to find an IMOS NetCDF file.
 
 For users who are already familiar with IMOS facilities and datasets, IMOS NetCDF files are also directly accessible via an OPeNDAP catalog at :
 [[http://thredds.aodn.org.au/thredds/catalog/IMOS/catalog.html][http://thredds.aodn.org.au/thredds/catalog/IMOS/catalog.html]]
@@ -165,7 +165,7 @@ NetCDF files can be found at :
 In the example below, the ncParse function is used to extract temperature data from a Pulse mooring instrument and then produce a temperature time series plot.
 
 To paste the code in your MATLAB environment, please copy it from :
-[[https://github.com/aodn/imos_user_code_library/raw/blob/MATLAB_R2011/demos/abos.m][https://github.com/aodn/imos_user_code_library/raw/blob/MATLAB_R2011/demos/abos.m]]
+[[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/abos.m][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/abos.m]]
 [[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/abos.jpg]]
 
 ** 3.3 ACORN – Ocean Radar - non QC'd data
@@ -173,7 +173,7 @@ The Australian Coastal Ocean Radar Network (ACORN) facility comprises a coordina
 
 
 NetCDF files can be found at :
-[[http://thredds.aodn.org.au/thredds/catalog/IMOS/ACORN/catalog.html ][http://thredds.aodn.org.au/thredds/catalog/IMOS/ACORN/catalog.html ]]
+[[http://thredds.aodn.org.au/thredds/catalog/IMOS/ACORN/catalog.html][http://thredds.aodn.org.au/thredds/catalog/IMOS/ACORN/catalog.html]]
 Monthly aggregated files are also available in the following folders:
 monthly_gridded_1h-avg-current-map_QC
 monthly_gridded_1h-avg-current-map_non-QC
@@ -190,7 +190,7 @@ To paste the code in your MATLAB environment, please copy it from :
 The Australian National Facility for Ocean Gliders (ANFOG), with IMOS/NCRIS funding, deploys a fleet of eight gliders around Australia.
 
 NetCDF files can be found at :
-[[http://thredds.aodn.org.au/thredds/catalog/IMOS/ANFOG/seaglider/catalog.html ][http://thredds.aodn.org.au/thredds/catalog/IMOS/ANFOG/seaglider/catalog.html ]]
+[[http://thredds.aodn.org.au/thredds/catalog/IMOS/ANFOG/seaglider/catalog.html][http://thredds.aodn.org.au/thredds/catalog/IMOS/ANFOG/seaglider/catalog.html]]
 In the example below, we demonstrate how to use the ncParse function to plot  salinity data as well as depth data in a same graph. Only the data points with a Quality Control flag greater than 1 (which means 'good data' , please refers to IMOS NetCDF User Manual for a description of the Quality Control, available at [[http://imos.org.au/facility_manuals.html][http://imos.org.au/facility_manuals.html]])
 
 To paste the code in your MATLAB environment, please copy it from :
@@ -204,7 +204,7 @@ The Australian National Mooring Network Facility is a series of national referen
 
 
 NetCDF files can be found at :
-[[http://thredds.aodn.org.au/thredds/catalog/IMOS/ANMN/catalog.html ][http://thredds.aodn.org.au/thredds/catalog/IMOS/ANMN/catalog.html ]]
+[[http://thredds.aodn.org.au/thredds/catalog/IMOS/ANMN/catalog.html][http://thredds.aodn.org.au/thredds/catalog/IMOS/ANMN/catalog.html]]
 In the example below, we demonstrate how to use the ncParse function to plot the U current variable measured with an ADCP instrument (in Western Australia).
 
 To paste the code in your MATLAB environment, please copy it from :
@@ -217,7 +217,7 @@ To paste the code in your MATLAB environment, please copy it from :
 The IMOS Autonomous Underwater Vehicle (AUV) Facility operates an ocean going AUV called Sirius capable of undertaking high resolution, geo-referenced survey work.
 
 NetCDF files can be found at :
-[[http://thredds.aodn.org.au/thredds/catalog/IMOS/AUV/catalog.html ][http://thredds.aodn.org.au/thredds/catalog/IMOS/AUV/catalog.html ]]
+[[http://thredds.aodn.org.au/thredds/catalog/IMOS/AUV/catalog.html][http://thredds.aodn.org.au/thredds/catalog/IMOS/AUV/catalog.html]]
 In the example below, the ncParse function is used to extract depth, temperature, and time data and then produce a multiple time-series plot showing the variation of water temperature with depth and time during the robot’s dive. 
 
 To paste the code in your MATLAB environment, please copy it from :
