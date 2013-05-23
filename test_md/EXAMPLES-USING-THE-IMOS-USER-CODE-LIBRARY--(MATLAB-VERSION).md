@@ -2,30 +2,31 @@ test
 =====================================
 
 
-* 1. Introduction
+# 1. Introduction
 This document intends to present how to load IMOS NetCDF data into a MATLAB environment, and offers some suggestions about how to use the data once loaded. The starting point is running the NetCDF parser from the IMOS user code library.
 
 The examples provided in this document only represent a tiny bit of the content of most of the NetCDF files. There are usually many more variables available in a NetCDF file, and therefore many other ways to display data.
 
-** 1.1 Installation of the IMOS User Code Library (MATLAB)
+## 1.1 Installation of the IMOS User Code Library (MATLAB)
 
 The IMOS User Code Library for MATLAB can be downloaded from:
-[[https://github.com/aodn/imos_user_code_library/tree/master/MATLAB_R2011][https://github.com/aodn/imos_user_code_library/tree/master/MATLAB_R2011]]It can be checked out using a Git client,  or be downloaded as a zip file :
-[[https://github.com/aodn/imos_user_code_library/archive/master.zip][https://github.com/aodn/imos_user_code_library/archive/master.zip]]
-A tertiary toolbox, nctooblox,  needs to be installed. Please follow the description available at [[http://code.google.com/p/nctoolbox/][http://code.google.com/p/nctoolbox]].
+[https://github.com/aodn/imos_user_code_library/tree/master/MATLAB_R2011](https://github.com/aodn/imos_user_code_library/tree/master/MATLAB_R2011)
+It can be checked out using a Git client,  or be downloaded as a zip file :
+[https://github.com/aodn/imos_user_code_library/archive/master.zip](https://github.com/aodn/imos_user_code_library/archive/master.zip)
+A tertiary toolbox, nctooblox,  needs to be installed. Please follow the description available at (http://code.google.com/p/nctoolbox/][http://code.google.com/p/nctoolbox).
 
-** 1.2 Finding an IMOS NetCDF File
+## 1.2 Finding an IMOS NetCDF File
 In order to find a dataset you are interested in, please refer to the portal help:
-[[http://portalhelp.aodn.org.au/Portal2_help/][http://portalhelp.aodn.org.au/Portal2_help/]]A HOWTO has been written to help any user in his way to find an IMOS NetCDF file.
+[http://portalhelp.aodn.org.au/Portal2_help/](http://portalhelp.aodn.org.au/Portal2_help/) . A HOWTO has been written to help any user in his way to find an IMOS NetCDF file.
 
 For users who are already familiar with IMOS facilities and datasets, IMOS NetCDF files are also directly accessible via an OPeNDAP catalog at :
-[[http://thredds.aodn.org.au/thredds/catalog/IMOS/catalog.html][http://thredds.aodn.org.au/thredds/catalog/IMOS/catalog.html]]
+[http://thredds.aodn.org.au/thredds/catalog/IMOS/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/catalog.html)
 
-Once a NetCDF file has been chosen to work with (See [[http://portalhelp.aodn.org.au/Portal2_help/?q=node/112][http://portalhelp.aodn.org.au/Portal2_help/?q=node/112]]),  the user needs to go to the 'OPeNDAP Dataset Access Form' page. The 'Data URL' located just above the 'Global Attributes' field is the URL which needs to be replaced in the examples which we'll present in the following sections.
+Once a NetCDF file has been chosen to work with (See [http://portalhelp.aodn.org.au/Portal2_help/?q=node/112](http://portalhelp.aodn.org.au/Portal2_help/?q=node/112)),  the user needs to go to the 'OPeNDAP Dataset Access Form' page. The 'Data URL' located just above the 'Global Attributes' field is the URL which needs to be replaced in the examples which we'll present in the following sections.
 
 The NetCDF file can also be downloaded to the user’s local machine using the HTTP Server option on the THREDDS options page. In this case, the user has to replace the 'Data URL' variable with the local address of the NetCDF file when using ncParse in the following examples.
 
-* 2. General Features of the IMOS user code library
+# 2. General Features of the IMOS user code library
 The first step consists in parsing a NetCDF file, whether this file is available locally or remotely on an OPeNDAP server.
 
 
@@ -35,27 +36,27 @@ file_URL = 'http://thredds.aodn.org.au/thredds/dodsC/IMOS/eMII/demos/SOOP/SOOP-T
 dataset = ncParse(file_URL) ;`
 ```
 
-** 2.1 Output structure
+## 2.1 Output structure
 ncParse provides a Matlab structure with 2 fields variables and metadata. Metadata contains the NetCDF global attributes while variables contains the variable attributes and their values...
 
-#+BEGIN_EXAMPLE
+```matlab
 >> dataset
-#+END_EXAMPLE
+```
 
-#+BEGIN_EXAMPLE
+```matlab
 metadata: [1x1 struct]
 variables: [1x1 struct]
 dimensions: [1x1 struct]
-#+END_EXAMPLE
+```
 
-** 2.2 Discover Metadata
+## 2.2 Discover Metadata
 In order to see all the global attributes available, type in your command window:
 
-#+BEGIN_EXAMPLE
+```matlab
 >> dataset.metadata
-#+END_EXAMPLE
+```
 
-#+BEGIN_EXAMPLE
+```matlab
 project: 'Integrated Marine Observing System (IMOS)'
 conventions: 'IMOS-1.2'
 title: [1x159 char]
@@ -85,25 +86,25 @@ citation: [1x126 char]
 acknowledgment: [1x385 char]
 distribution_statement: [1x118 char]
 netcdf_filename: 'IMOS_SOOP-TMV_TSB_20110709T092744Z_VLST_FV02_transect-D2M_END-20110709T203700Z.nc'
-#+END_EXAMPLE
+```
 
 You can attach to the Matlab variable 'title' the corresponding NetCDF global attribute:
-#+BEGIN_EXAMPLE
+```matlab
 title = dataset.metadata.title
-#+END_EXAMPLE
+```
 
-#+BEGIN_EXAMPLE
+```matlab
 title =
 Temperature, salinity, fluorescence and turbidity Data collected by the Spirit of Tasmania ferry 1 - Transect between Devonport and Melbourne on the09-Jul-2011
-#+END_EXAMPLE
+```
 
-** 2.3 Discover Variables
+## 2.3 Discover Variables
 In order to list all the variables available in each NetCDF file,  type:
-#+BEGIN_EXAMPLE
+```matlab
 dataset.variables 
-#+END_EXAMPLE
+```
 
-#+BEGIN_EXAMPLE
+```matlab
 TEMP: [1x1 struct]
 TEMP_2: [1x1 struct]
 COND: [1x1 struct]
@@ -112,59 +113,56 @@ CPHL: [1x1 struct]
 TURB: [1x1 struct]
 LATITUDE: [1x1 struct]
 LONGITUDE: [1x1 struct]
-#+END_EXAMPLE
+```
 
 - To access the Temperature variable :
 data values
-#+BEGIN_EXAMPLE
+```matlab
 >> dataset.variables.TEMP.data
-#+END_EXAMPLE
+```
 
 - names of corresponding dimension variables
-#+BEGIN_EXAMPLE
+```matlab
 >> dataset.variables.TEMP.dimensions
-#+END_EXAMPLE
-
-#+BEGIN_EXAMPLE
 'TIME'
-#+END_EXAMPLE
+```
 
 - quality control flags
-#+BEGIN_EXAMPLE
+```matlab
 >> dataset.variables.TEMP.flags
-#+END_EXAMPLE
+```
 
 - variable attributes
 
-** 2.4 Discover Dimensions
+## 2.4 Discover Dimensions
 The dimensions values attached to each variable, visible in dataset.variables.VARIABLE.dimensions, can be found in:
-#+BEGIN_EXAMPLE
+```matlab
 >> dataset.dimensions.TIME.data % 1st possibility
-#+END_EXAMPLE
+```
 
-#+BEGIN_EXAMPLE
+```matlab
 >> dataset.dimensions.(char(dataset.variables.TEMP.dimensions{1})).data % 2nd possibility to access to the data of the first dimension.
-#+END_EXAMPLE
+```
 
-* 3. Dataset examples – Using the NetCDF Parser for Plotting
-** 3.1 AATAMS – Animal Tagging and Monitoring -  non QC'd data
+# 3. Dataset examples – Using the NetCDF Parser for Plotting
+## 3.1 AATAMS – Animal Tagging and Monitoring -  non QC'd data
 
 The Australian Animal Tagging And Monitoring System (AATAMS) is a coordinated marine animal tagging project. CTD Satellite Relay Data Loggers are used to explore how marine mammal behaviour relates to their oceanic environment.
 
 NetCDF files can be found at :
-[[http://thredds.aodn.org.au/thredds/catalog/IMOS/AATAMS/marine_mammal_ctd-tag/catalog.html][http://thredds.aodn.org.au/thredds/catalog/IMOS/AATAMS/marine_mammal_ctd-tag/catalog.html]]
+[http://thredds.aodn.org.au/thredds/catalog/IMOS/AATAMS/marine_mammal_ctd-tag/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/AATAMS/marine_mammal_ctd-tag/catalog.html)
 In the example below, we demonstrate how to use the ncParse function to plot all the animal's dives as a single profile time-series of temperature, measured by a CTD tag.
 
 To paste the code in your MATLAB environment, please copy it from :
-[[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/aatams.m][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/aatams.m]]
+[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/aatams.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/aatams.m)
 [[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/aatams2.jpg]]
 /Example of a Temperature Profile Time-series from AATAMS data/
 
 [[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/aatams1.jpg]]
 Example of a Temperature profile from AATAMS data
 
-**  3.2 ABOS – Deep Water Mooring
-*** 3.2.1 Southern Ocean Time-series -  non QC'd data
+##  3.2 ABOS – Deep Water Mooring
+### 3.2.1 Southern Ocean Time-series -  non QC'd data
 The Southern Ocean Time Series (SOTS) sub-facility provides high temporal resolution observations in sub-Antarctic waters. Observations are broad and include measurements of physical, chemical and biogeochemical parameters from multiple deep-water moorings.
 
 NetCDF files can be found at :
