@@ -308,7 +308,8 @@ _Example of a Sea Water Temperature at 5m depth on the Great Barrier Reaf from F
 IMOS Ship of Opportunity Underway Expandable Bathythermographs (XBT) group is a research and data collection project working within the IMOS Ship of Opportunity Multi-Disciplinary Underway Network sub-facility. 
 
 NetCDF files can be found at :
-[http://thredds.aodn.org.au/thredds/catalog/IMOS/SOOP/SOOP-XBT/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/SOOP/SOOP-XBT/catalog.html  ]]
+[http://thredds.aodn.org.au/thredds/catalog/IMOS/SOOP/SOOP-XBT/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/SOOP/SOOP-XBT/catalog.html)
+
 In the example below, we demonstrate how to use the ncParse function to plot a XBT temperature profile. 
 
 To paste the code in your MATLAB environment, please copy it from :
