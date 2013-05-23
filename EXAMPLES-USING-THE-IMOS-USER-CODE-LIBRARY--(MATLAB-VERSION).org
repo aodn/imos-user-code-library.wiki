@@ -336,7 +336,7 @@ To paste the code in your MATLAB environment, please copy it from :
 [[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_l3p.jpg]]
 /Example of Sea Surface Temperature plot from a L3P product centered on the GBR/
 
-3.10.4 GHRSST – L3C – multi swath, single sensor 
+*** 3.10.4 GHRSST – L3C – multi swath, single sensor 
 Please refer to the SRS product Help page : http://portalhelp.aodn.org.au/Portal2_help/?q=node/149
 
 NetCDF files can be found at : 
@@ -351,7 +351,7 @@ To paste the code in your MATLAB environment, please copy it from :
 [[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_l3c.jpg]]
 /Example of Sea Surface Temperature plot from a L3C product/
 
-3.10.5 GHRSST – L3S – multi swath, multi sensor, one day – Geographic subset 
+*** 3.10.5 GHRSST – L3S – multi swath, multi sensor, one day – Geographic subset 
 Please refer to the SRS product Help page : http://portalhelp.aodn.org.au/Portal2_help/?q=node/149
 
 NetCDF files can be found at : 
