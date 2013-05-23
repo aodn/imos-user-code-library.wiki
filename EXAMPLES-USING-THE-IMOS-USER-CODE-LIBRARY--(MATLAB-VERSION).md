@@ -369,10 +369,10 @@ _Example of Absorption Data plot from the BioOptical database dataset_
 _Example of Absorption Data at different depth from the BioOptical database dataset_
 
 ### 3.10.3 GHRSST – L3P mosaic
-Please refer to the SRS product Help page : [http://portalhelp.aodn.org.au/Portal2_help/?q=node/149](http://portalhelp.aodn.org.au/Portal2_help/?q=node/149]]
+Please refer to the SRS product Help page : [http://portalhelp.aodn.org.au/Portal2_help/?q=node/149](http://portalhelp.aodn.org.au/Portal2_help/?q=node/149)
 
 NetCDF files can be found at : 
-[http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/GHRSST-SSTsubskin/](http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/GHRSST-SSTsubskin/]]
+[http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/GHRSST-SSTsubskin/](http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/GHRSST-SSTsubskin/)
 
 In the example below, we demonstrate how to use the ncParse function to plot the Sea Surface Temperature from a gridded data product.
 
@@ -386,7 +386,7 @@ _Example of Sea Surface Temperature plot from a L3P product centered on the GBR_
 Please refer to the SRS product Help page : http://portalhelp.aodn.org.au/Portal2_help/?q=node/149
 
 NetCDF files can be found at : 
-[http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/SRS-SST/L3C-01day/](http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/SRS-SST/L3C-01day/]]
+[http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/SRS-SST/L3C-01day/](http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/SRS-SST/L3C-01day/)
 
 In the example below, we demonstrate how to use the ncParse function to plot the Sea Surface Temperature from a gridded data product.
 
@@ -401,7 +401,7 @@ _Example of Sea Surface Temperature plot from a L3C product_
 Please refer to the SRS product Help page : http://portalhelp.aodn.org.au/Portal2_help/?q=node/149
 
 NetCDF files can be found at : 
-[http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/SRS-SST/L3S-01day/](http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/SRS-SST/L3S-01day/]]
+[http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/SRS-SST/L3S-01day/](http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/SRS-SST/L3S-01day/)
 
 In the example below, we demonstrate how to use the ncParse function to plot the Sea Surface Temperature from a gridded data product
 
