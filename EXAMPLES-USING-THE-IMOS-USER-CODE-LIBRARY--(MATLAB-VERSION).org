@@ -331,6 +331,7 @@ NetCDF files can be found at :
 [[http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/GHRSST-SSTsubskin/][http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/GHRSST-SSTsubskin/]]
 In the example below, we demonstrate how to use the ncParse function to plot the Sea Surface Temperature from a gridded data product.
 
+Warning : this dataset can take a while to be loaded on your machine, or create some java memory heap space errors if your machine lacks off memory.
 To paste the code in your MATLAB environment, please copy it from :
 [[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3p.m][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3p.m]]
 [[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_l3p.jpg]]
@@ -344,6 +345,7 @@ NetCDF files can be found at :
 
 In the example below, we demonstrate how to use the ncParse function to plot the Sea Surface Temperature from a gridded data product.
 
+Warning : this dataset can take a while to be loaded on your machine, or create some java memory heap space errors if your machine lacks off memory.
 To paste the code in your MATLAB environment, please copy it from :
 [[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3c.m][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3c.m]]
 
@@ -358,6 +360,7 @@ NetCDF files can be found at :
 
 /In the example below, we demonstrate how to use the ncParse function to plot the Sea Surface Temperature from a gridded data product./
 
+Warning : this dataset can take a while to be loaded on your machine, or create some java memory heap space errors if your machine lacks off memory.
 To paste the code in your MATLAB environment, please copy it from :
 [[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3s.m][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3s.m]]
 [[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_l3s.jpg]]
