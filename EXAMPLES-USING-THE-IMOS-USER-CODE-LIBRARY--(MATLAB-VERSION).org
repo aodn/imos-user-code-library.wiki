@@ -1,5 +1,5 @@
-
-
+Precious::App.set(:wiki_options, {:universal_toc => true})
+[[_TOC_]]
 * 1. Introduction
 This document intends to present how to load IMOS NetCDF data into a MATLAB environment, and offers some suggestions about how to use the data once loaded. The starting point is running the NetCDF parser from the IMOS user code library.
 
@@ -367,4 +367,3 @@ To paste the code in your MATLAB environment, please copy it from :
 [[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3s.m][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3s.m]]
 [[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_l3s.jpg]]
 /Example of Sea Surface Temperature plot from a L3S product/
-
