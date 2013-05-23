@@ -1,4 +1,4 @@
-**Table of Contents** 
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
 
 - [1. Introduction](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY\--(MATLAB-VERSION\)#1-introduction)
 	- [1.1 Installation of the IMOS User Code Library (MATLAB)](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY\--(MATLAB-VERSION\)#11-installation-of-the-imos-user-code-library-matlab)
@@ -28,7 +28,7 @@
 		- [3.10.2 Bio-Optical database – Absorption data](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY\--(MATLAB-VERSION\)#3102-bio-optical-database-–-absorption-data)
 		- [3.10.3 GHRSST – L3P mosaic](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY\--(MATLAB-VERSION\)#3103-ghrsst-–-l3p-mosaic)
 		- [3.10.4 GHRSST – L3C – multi swath, single sensor](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY\--(MATLAB-VERSION\)#3104-ghrsst-–-l3c-–-multi-swath-single-sensor)
-		- [3.10.5 GHRSST – L3S – multi swath, multi sensor, one day – Geographic subset](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY\--(MATLAB-VERSION\)#3105-ghrsst-–-l3s-–-multi-swath-multi-sensor-one-day-–-geographic-subset)
+		- [3.10.5 GHRSST – L3S – multi swath, multi sensor, one day](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY\--(MATLAB-VERSION\)#3105-ghrsst-–-l3s-–-multi-swath-multi-sensor-one-day)
 
 # 1. Introduction
 This document intends to present how to load IMOS NetCDF data into a MATLAB environment, and offers some suggestions about how to use the data once loaded. The starting point is running the NetCDF parser from the IMOS user code library.
@@ -382,7 +382,7 @@ To paste the code in your MATLAB environment, please copy it from :
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_l3c.jpg)
 /Example of Sea Surface Temperature plot from a L3C product/
 
-### 3.10.5 GHRSST – L3S – multi swath, multi sensor, one day – Geographic subset 
+### 3.10.5 GHRSST – L3S – multi swath, multi sensor, one day
 Please refer to the SRS product Help page : http://portalhelp.aodn.org.au/Portal2_help/?q=node/149
 
 NetCDF files can be found at : 
