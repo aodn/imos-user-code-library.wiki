@@ -1,34 +1,33 @@
 **Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
-
-- [1. Introduction](#1-introduction)
-	- [1.1 Installation of the IMOS User Code Library (MATLAB)](#11-installation-of-the-imos-user-code-library-matlab)
-	- [1.2 Finding an IMOS NetCDF File](#12-finding-an-imos-netcdf-file)
-- [2. General Features of the IMOS user code library](#2-general-features-of-the-imos-user-code-library)
-	- [2.1 Output structure](#21-output-structure)
-	- [2.2 Discover Metadata](#22-discover-metadata)
-	- [2.3 Discover Variables](#23-discover-variables)
-	- [2.4 Discover Dimensions](#24-discover-dimensions)
-- [3. Dataset examples – Using the NetCDF Parser for Plotting](#3-dataset-examples-–-using-the-netcdf-parser-for-plotting)
-	- [3.1 AATAMS – Animal Tagging and Monitoring -  non QC'd data](#31-aatams-–-animal-tagging-and-monitoring----non-qc'd-data)
-	- [3.2 ABOS – Deep Water Mooring](#32-abos-–-deep-water-mooring)
-		- [3.2.1 Southern Ocean Time-series -  non QC'd data](#321-southern-ocean-time-series----non-qc'd-data)
-	- [3.3 ACORN – Ocean Radar - non QC'd data](#33-acorn-–-ocean-radar---non-qc'd-data)
-	- [3.4 ANFOG – Ocean Gliders - QC'd good data](#34-anfog-–-ocean-gliders---qc'd-good-data)
-	- [3.5 ANMN – National Mooring Network - QC'd good data](#35-anmn-–-national-mooring-network---qc'd-good-data)
-	- [3.6 AUV – Autonomous Underwater Vehicle - non QC'd data](#36-auv-–-autonomous-underwater-vehicle---non-qc'd-data)
-	- [3.7 Argo – Argo Floats Program - non QC'd data](#37-argo-–-argo-floats-program---non-qc'd-data)
-		- [3.7.1 Example 1](#371-example-1)
-		- [3.7.2 Example 2](#372-example-2)
-	- [3.8 FAIMMS – Wireless Sensor Networks - QC'd good data](#38-faimms-–-wireless-sensor-networks---qc'd-good-data)
-	- [3.9 SOOP – Ship Of Opportunities](#39-soop-–-ship-of-opportunities)
-		- [3.9.1 XBT - expandable bathythermographs - QC'd data](#391-xbt---expandable-bathythermographs---qc'd-data)
-		- [3.9.2 Sea Surface Temperature sub-facility – Bureau of Meteorology QC](#392-sea-surface-temperature-sub-facility-–-bureau-of-meteorology-qc)
-	- [3.10 SRS – Satellite Remote Sensing](#310-srs-–-satellite-remote-sensing)
-		- [3.10.1 Bio-Optical database – Pigment data](#3101-bio-optical-database-–-pigment-data)
-		- [3.10.2 Bio-Optical database – Absorption data](#3102-bio-optical-database-–-absorption-data)
-		- [3.10.3 GHRSST – L3P mosaic](#3103-ghrsst-–-l3p-mosaic)
-		- [3.10.4 GHRSST – L3C – multi swath, single sensor](#3104-ghrsst-–-l3c-–-multi-swath-single-sensor)
-		- [3.10.5 GHRSST – L3S – multi swath, multi sensor, one day – Geographic subset](#3105-ghrsst-–-l3s-–-multi-swath-multi-sensor-one-day-–-geographic-subset)
+- [1. Introduction](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#1-introduction)
+	- [1.1 Installation of the IMOS User Code Library (MATLAB)](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#11-installation-of-the-imos-user-code-library-matlab)
+	- [1.2 Finding an IMOS NetCDF File](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#12-finding-an-imos-netcdf-file)
+- [2. General Features of the IMOS user code library](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#2-general-features-of-the-imos-user-code-library)
+	- [2.1 Output structure](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#21-output-structure)
+	- [2.2 Discover Metadata](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#22-discover-metadata)
+	- [2.3 Discover Variables](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#23-discover-variables)
+	- [2.4 Discover Dimensions](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#24-discover-dimensions)
+- [3. Dataset examples – Using the NetCDF Parser for Plotting](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#3-dataset-examples-–-using-the-netcdf-parser-for-plotting)
+	- [3.1 AATAMS – Animal Tagging and Monitoring -  non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#31-aatams-–-animal-tagging-and-monitoring----non-qc'd-data)
+	- [3.2 ABOS – Deep Water Mooring](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#32-abos-–-deep-water-mooring)
+		- [3.2.1 Southern Ocean Time-series -  non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#321-southern-ocean-time-series----non-qc'd-data)
+	- [3.3 ACORN – Ocean Radar - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#33-acorn-–-ocean-radar---non-qc'd-data)
+	- [3.4 ANFOG – Ocean Gliders - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#34-anfog-–-ocean-gliders---qc'd-good-data)
+	- [3.5 ANMN – National Mooring Network - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#35-anmn-–-national-mooring-network---qc'd-good-data)
+	- [3.6 AUV – Autonomous Underwater Vehicle - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#36-auv-–-autonomous-underwater-vehicle---non-qc'd-data)
+	- [3.7 Argo – Argo Floats Program - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#37-argo-–-argo-floats-program---non-qc'd-data)
+		- [3.7.1 Example 1](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#371-example-1)
+		- [3.7.2 Example 2](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#372-example-2)
+	- [3.8 FAIMMS – Wireless Sensor Networks - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#38-faimms-–-wireless-sensor-networks---qc'd-good-data)
+	- [3.9 SOOP – Ship Of Opportunities](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#39-soop-–-ship-of-opportunities)
+		- [3.9.1 XBT - expandable bathythermographs - QC'd data](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#391-xbt---expandable-bathythermographs---qc'd-data)
+		- [3.9.2 Sea Surface Temperature sub-facility – Bureau of Meteorology QC](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#392-sea-surface-temperature-sub-facility-–-bureau-of-meteorology-qc)
+	- [3.10 SRS – Satellite Remote Sensing](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#310-srs-–-satellite-remote-sensing)
+		- [3.10.1 Bio-Optical database – Pigment data](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#3101-bio-optical-database-–-pigment-data)
+		- [3.10.2 Bio-Optical database – Absorption data](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#3102-bio-optical-database-–-absorption-data)
+		- [3.10.3 GHRSST – L3P mosaic](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#3103-ghrsst-–-l3p-mosaic)
+		- [3.10.4 GHRSST – L3C – multi swath, single sensor](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#3104-ghrsst-–-l3c-–-multi-swath-single-sensor)
+		- [3.10.5 GHRSST – L3S – multi swath, multi sensor, one day – Geographic subset](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#3105-ghrsst-–-l3s-–-multi-swath-multi-sensor-one-day-–-geographic-subset)
 
 # 1. Introduction
 This document intends to present how to load IMOS NetCDF data into a MATLAB environment, and offers some suggestions about how to use the data once loaded. The starting point is running the NetCDF parser from the IMOS user code library.
@@ -183,10 +182,10 @@ In the example below, we demonstrate how to use the ncParse function to plot all
 
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/aatams.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/aatams.m)
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/aatams2.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/aatams2.jpg)
 /Example of a Temperature Profile Time-series from AATAMS data/
 
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/aatams1.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/aatams1.jpg)
 Example of a Temperature profile from AATAMS data
 
 ##  3.2 ABOS – Deep Water Mooring
@@ -199,7 +198,7 @@ In the example below, the ncParse function is used to extract temperature data f
 
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/abos.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/abos.m)
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/abos.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/abos.jpg)
 
 ## 3.3 ACORN – Ocean Radar - non QC'd data
 The Australian Coastal Ocean Radar Network (ACORN) facility comprises a coordinated network of HF radars delivering real-time, non-quality controlled and delayed-mode, quality controlled surface current data into a national archive.
@@ -216,7 +215,7 @@ In the example below, we demonstrate how to use the ncParse function to plot  ve
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/acorn.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/acorn.m)
 
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/acorn.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/acorn.jpg)
 /Example of a Sea Water Speed gridded data with a Velocity Field from ACORN data/
 
 ## 3.4 ANFOG – Ocean Gliders - QC'd good data
@@ -228,7 +227,7 @@ In the example below, we demonstrate how to use the ncParse function to plot  sa
 
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/anfog.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/anfog.m)
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/anfog.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/anfog.jpg)
 /Example of Sea Water Time-series taken during a SeaGlider Dive. Filtered to plot good data only/
 
 
@@ -243,7 +242,7 @@ In the example below, we demonstrate how to use the ncParse function to plot the
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/anmn_adcp.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/anmn_adcp.m)
 
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/anmn_adcp.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/anmn_adcp.jpg)
 /Example of a Sea Water Velocity plot from ADCP data/
 
 ## 3.6 AUV – Autonomous Underwater Vehicle - non QC'd data
@@ -256,7 +255,7 @@ In the example below, the ncParse function is used to extract depth, temperature
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/auv.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/auv.m)
 
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/auv.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/auv.jpg)
 /Example of a Temperature Time-series plot during an AUV dive/
 
 ## 3.7 Argo – Argo Floats Program - non QC'd data
@@ -270,10 +269,10 @@ In the examples below, we demonstrate how to use the ncParse function to plot Ar
 ### 3.7.1 Example 1
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/argo1.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/argo1.m)
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/Argo1.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/Argo1.jpg)
 /Example of all Profile Locations of Argo Floats/
 
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/Argo2.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/Argo2.jpg)
 /Example of a Sea Water Temperature profile from an Argo float/
 
 
@@ -281,7 +280,7 @@ To paste the code in your MATLAB environment, please copy it from :
 
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/argo2.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/argo2.m)
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/Argo3.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/Argo3.jpg)
 /Example of a Sea Water Temperature Time-series profile from an Argo float with its location over time/
 
 ## 3.8 FAIMMS – Wireless Sensor Networks - QC'd good data
@@ -294,7 +293,7 @@ In the example below, we demonstrate how to use the ncParse function to plot a t
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/faimms.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/faimms.m)
 
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/faimms.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/faimms.jpg)
 /Example of a Sea Water Temperature at 5m depth on the Great Barrier Reaf from FAIMMS data/
 
 ## 3.9 SOOP – Ship Of Opportunities
@@ -307,9 +306,9 @@ In the example below, we demonstrate how to use the ncParse function to plot a X
 
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/soop_xbt.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/soop_xbt.m)
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/soop_xbt2.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/soop_xbt2.jpg)
 /Example of Sea Water Temperature Profile from XBT data/
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/soop_xbt1.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/soop_xbt1.jpg)
 /Example of Sea Water Temperature Time-series Profile from XBT data with the profiles' location/
 
 ### 3.9.2 Sea Surface Temperature sub-facility – Bureau of Meteorology QC
@@ -321,7 +320,7 @@ In the example below, we demonstrate how to use the ncParse function to plot a S
 
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/soop_sst.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/soop_sst.m)
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/soop_sst.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/soop_sst.jpg)
 /Example of SOOP SST transect/
 
 ## 3.10 SRS – Satellite Remote Sensing 
@@ -335,7 +334,7 @@ In the example below, we demonstrate how to use the ncParse function to plot a C
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_BioOptical_pigment.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_BioOptical_pigment.m)
 
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_BioOptical_pigment.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_BioOptical_pigment.jpg)
 /Example of Pigment Data Profile from the BioOptical database dataset/
 
 ### 3.10.2 Bio-Optical database – Absorption data 
@@ -349,9 +348,9 @@ To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_BioOptical_absorption.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_BioOptical_absorption.m)
 
 
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_BioOptical_absorption1.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_BioOptical_absorption1.jpg)
 /Example of Absorption Data plot from the BioOptical database dataset/
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_BioOptical_absorption2.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_BioOptical_absorption2.jpg)
 /Example of Absorption Data at different depth from the BioOptical database dataset/
 
 ### 3.10.3 GHRSST – L3P mosaic
@@ -364,7 +363,7 @@ In the example below, we demonstrate how to use the ncParse function to plot the
 Warning : this dataset can take a while to be loaded on your machine, or create some java memory heap space errors if your machine lacks off memory.
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3p.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3p.m)
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_l3p.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_l3p.jpg)
 /Example of Sea Surface Temperature plot from a L3P product centered on the GBR/
 
 ### 3.10.4 GHRSST – L3C – multi swath, single sensor 
@@ -379,7 +378,7 @@ Warning : this dataset can take a while to be loaded on your machine, or create 
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3c.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3c.m)
 
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_l3c.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_l3c.jpg)
 /Example of Sea Surface Temperature plot from a L3C product/
 
 ### 3.10.5 GHRSST – L3S – multi swath, multi sensor, one day – Geographic subset 
@@ -393,5 +392,5 @@ NetCDF files can be found at :
 Warning : this dataset can take a while to be loaded on your machine, or create some java memory heap space errors if your machine lacks off memory.
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3s.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3s.m)
-[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_l3s.jpg]
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_l3s.jpg)
 /Example of Sea Surface Temperature plot from a L3S product/
