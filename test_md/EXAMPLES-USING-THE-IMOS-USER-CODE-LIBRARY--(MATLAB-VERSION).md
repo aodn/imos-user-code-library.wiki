@@ -2,7 +2,7 @@ test
 =====================================
 
 
-# 1. Introduction
+[# 1. Introduction][ref1]
 This document intends to present how to load IMOS NetCDF data into a MATLAB environment, and offers some suggestions about how to use the data once loaded. The starting point is running the NetCDF parser from the IMOS user code library.
 
 The examples provided in this document only represent a tiny bit of the content of most of the NetCDF files. There are usually many more variables available in a NetCDF file, and therefore many other ways to display data.
