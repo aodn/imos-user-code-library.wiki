@@ -347,7 +347,6 @@ In the example below, we demonstrate how to use the ncParse function to plot the
 To paste the code in your MATLAB environment, please copy it from :
 [[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3c.m][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3c.m]]
 
-[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3c.m]]
 [[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_l3c.jpg]]
 /Example of Sea Surface Temperature plot from a L3C product/
 
@@ -357,11 +356,9 @@ Please refer to the SRS product Help page : http://portalhelp.aodn.org.au/Portal
 NetCDF files can be found at : 
 [[http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/SRS-SST/L3S-01day/][http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/SRS-SST/L3S-01day/]]
 
-In the example below, we demonstrate how to use the ncParse function to plot the Sea Surface Temperature from a gridded data product.
+/In the example below, we demonstrate how to use the ncParse function to plot the Sea Surface Temperature from a gridded data product./
 
 To paste the code in your MATLAB environment, please copy it from :
 [[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3s.m][https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3s.m]]
-  
-[https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3s.m]]
 [[https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_l3s.jpg]]
 /Example of Sea Surface Temperature plot from a L3S product/
