@@ -39,8 +39,10 @@ The examples provided in this document only represent a tiny bit of the content 
 
 The IMOS User Code Library for MATLAB can be downloaded from:
 [https://github.com/aodn/imos_user_code_library/tree/master/MATLAB_R2011](https://github.com/aodn/imos_user_code_library/tree/master/MATLAB_R2011)
+
 It can be checked out using a Git client,  or be downloaded as a zip file :
 [https://github.com/aodn/imos_user_code_library/archive/master.zip](https://github.com/aodn/imos_user_code_library/archive/master.zip)
+
 A tertiary toolbox, nctooblox,  needs to be installed. Please follow the description available at (http://code.google.com/p/nctoolbox/](http://code.google.com/p/nctoolbox).
 
 ## 1.2 Finding an IMOS NetCDF File
@@ -209,6 +211,7 @@ The Australian Coastal Ocean Radar Network (ACORN) facility comprises a coordina
 
 NetCDF files can be found at :
 [http://thredds.aodn.org.au/thredds/catalog/IMOS/ACORN/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/ACORN/catalog.html)
+
 Monthly aggregated files are also available in the following folders:
 monthly_gridded_1h-avg-current-map_QC
 monthly_gridded_1h-avg-current-map_non-QC
@@ -353,6 +356,7 @@ The bio-optical data base underpins the assessment of ocean colour products in t
 
 NetCDF files can be found at : 
 [http://thredds.aodn.org.au/thredds/catalog/IMOS/SRS/BioOptical/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/SRS/BioOptical/catalog.html)
+
 In the example below, we demonstrate how to use the ncParse function to plot (1) the variation of Absorption coefficients of CDOM (gilvin) in discrete sea-water samples at different wavelengths and (2) the variation of absorption coefficients of CDOM at different wavelengths and different depths. 
 
 To paste the code in your MATLAB environment, please copy it from :
@@ -372,7 +376,7 @@ NetCDF files can be found at :
 
 In the example below, we demonstrate how to use the ncParse function to plot the Sea Surface Temperature from a gridded data product.
 
-Warning : this dataset can take a while to be loaded on your machine, or create some java memory heap space errors if your machine lacks off memory.
+**Warning** : this dataset can take a while to be loaded on your machine, or create some java memory heap space errors if your machine lacks off memory.
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3p.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3p.m)
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_l3p.jpg)
@@ -386,7 +390,7 @@ NetCDF files can be found at :
 
 In the example below, we demonstrate how to use the ncParse function to plot the Sea Surface Temperature from a gridded data product.
 
-Warning : this dataset can take a while to be loaded on your machine, or create some java memory heap space errors if your machine lacks off memory.
+**Warning** : this dataset can take a while to be loaded on your machine, or create some java memory heap space errors if your machine lacks off memory.
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3c.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3c.m)
 
@@ -401,7 +405,7 @@ NetCDF files can be found at :
 
 In the example below, we demonstrate how to use the ncParse function to plot the Sea Surface Temperature from a gridded data product
 
-Warning : this dataset can take a while to be loaded on your machine, or create some java memory heap space errors if your machine lacks off memory.
+**Warning** : this dataset can take a while to be loaded on your machine, or create some java memory heap space errors if your machine lacks off memory.
 To paste the code in your MATLAB environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3s.m](https://github.com/aodn/imos_user_code_library/blob/master/MATLAB_R2011/demos/srs_l3s.m)
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/srs_l3s.jpg)
