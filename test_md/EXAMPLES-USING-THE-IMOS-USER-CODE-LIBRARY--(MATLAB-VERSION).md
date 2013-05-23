@@ -1,5 +1,5 @@
 **Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
-- [1. Introduction](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY\-\-\(MATLAB-VERSION\)\#1-introduction)
+- [1. Introduction](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY\--(MATLAB-VERSION\)#1-introduction)
 	- [1.1 Installation of the IMOS User Code Library (MATLAB)](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY\-\-\(MATLAB-VERSION\)\#11-installation-of-the-imos-user-code-library-matlab)
 	- [1.2 Finding an IMOS NetCDF File](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#12-finding-an-imos-netcdf-file)
 - [2. General Features of the IMOS user code library](https://github.com/aodn/imos_user_code_library/wiki/EXAMPLES-USING-THE-IMOS-USER-CODE-LIBRARY--(MATLAB-VERSION)#2-general-features-of-the-imos-user-code-library)
