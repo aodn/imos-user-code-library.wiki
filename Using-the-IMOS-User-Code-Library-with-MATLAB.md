@@ -9,28 +9,28 @@
 	- [2.3 Discover Variables](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#23-discover-variables)
 	- [2.4 Discover Dimensions](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#24-discover-dimensions)
 	- [2.5 Harvest metadata only](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#25-harvest-metadata-only)
-	- [2.6 Harvest a subset a set of variables](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#26-harvest-a-subset-a-set-of-variables)
-- [3. Dataset examples – Using the NetCDF Parser for Plotting](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#3-dataset-examples-–-using-the-netcdf-parser-for-plotting)
-	- [3.1 AATAMS – Animal Tagging and Monitoring -  non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#31-aatams-–-animal-tagging-and-monitoring----non-qcd-data)
-	- [3.2 ABOS – Deep Water Mooring](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#32-abos-–-deep-water-mooring)
+	- [2.6 Harvest a subset of variables](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#26-harvest-a-subset-of-variables)
+- [3. Dataset examples – Using the NetCDF Parser for Plotting](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#3-dataset-examples--using-the-netcdf-parser-for-plotting)
+	- [3.1 AATAMS – Animal Tagging and Monitoring -  non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#31-aatams--animal-tagging-and-monitoring----non-qcd-data)
+	- [3.2 ABOS – Deep Water Mooring](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#32-abos--deep-water-mooring)
 		- [3.2.1 Southern Ocean Time-series -  non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#321-southern-ocean-time-series----non-qcd-data)
-	- [3.3 ACORN – Ocean Radar - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#33-acorn-–-ocean-radar---non-qcd-data)
-	- [3.4 ANFOG – Ocean Gliders - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#34-anfog-–-ocean-gliders---qcd-good-data)
-	- [3.5 ANMN – National Mooring Network - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#35-anmn-–-national-mooring-network---qcd-good-data)
-	- [3.6 AUV – Autonomous Underwater Vehicle - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#36-auv-–-autonomous-underwater-vehicle---non-qcd-data)
-	- [3.7 Argo – Argo Floats Program - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#37-argo-–-argo-floats-program---non-qcd-data)
+	- [3.3 ACORN – Ocean Radar - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#33-acorn--ocean-radar---non-qcd-data)
+	- [3.4 ANFOG – Ocean Gliders - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#34-anfog--ocean-gliders---qcd-good-data)
+	- [3.5 ANMN – National Mooring Network - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#35-anmn--national-mooring-network---qcd-good-data)
+	- [3.6 AUV – Autonomous Underwater Vehicle - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#36-auv--autonomous-underwater-vehicle---non-qcd-data)
+	- [3.7 Argo – Argo Floats Program - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#37-argo--argo-floats-program---non-qcd-data)
 		- [3.7.1 Example 1](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#371-example-1)
 		- [3.7.2 Example 2](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#372-example-2)
-	- [3.8 FAIMMS – Wireless Sensor Networks - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#38-faimms-–-wireless-sensor-networks---qcd-good-data)
-	- [3.9 SOOP – Ship Of Opportunities](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#39-soop-–-ship-of-opportunities)
+	- [3.8 FAIMMS – Wireless Sensor Networks - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#38-faimms--wireless-sensor-networks---qcd-good-data)
+	- [3.9 SOOP – Ship Of Opportunities](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#39-soop--ship-of-opportunities)
 		- [3.9.1 XBT - expandable bathythermographs - QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#391-xbt---expandable-bathythermographs---qcd-data)
-		- [3.9.2 Sea Surface Temperature sub-facility – Bureau of Meteorology QC](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#392-sea-surface-temperature-sub-facility-–-bureau-of-meteorology-qc)
-	- [3.10 SRS – Satellite Remote Sensing](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#310-srs-–-satellite-remote-sensing)
-		- [3.10.1 Bio-Optical database – Pigment data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#3101-bio-optical-database-–-pigment-data)
-		- [3.10.2 Bio-Optical database – Absorption data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#3102-bio-optical-database-–-absorption-data)
-		- [3.10.3 GHRSST – L3P mosaic](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#3103-ghrsst-–-l3p-mosaic)
-		- [3.10.4 GHRSST – L3C – multi swath, single sensor - subset of variables](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#3104-ghrsst-–-l3c-–-multi-swath-single-sensor---subset-of-variables)
-		- [3.10.5 GHRSST – L3S – multi swath, multi sensor, one day - subset of variables](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#3105-ghrsst-–-l3s-–-multi-swath-multi-sensor-one-day---subset-of-variables)
+		- [3.9.2 Sea Surface Temperature sub-facility – Bureau of Meteorology QC](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#392-sea-surface-temperature-sub-facility--bureau-of-meteorology-qc)
+	- [3.10 SRS – Satellite Remote Sensing](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#310-srs--satellite-remote-sensing)
+		- [3.10.1 Bio-Optical database – Pigment data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#3101-bio-optical-database--pigment-data)
+		- [3.10.2 Bio-Optical database – Absorption data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#3102-bio-optical-database--absorption-data)
+		- [3.10.3 GHRSST – L3P mosaic](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#3103-ghrsst--l3p-mosaic)
+		- [3.10.4 GHRSST – L3C – multi swath, single sensor - subset of variables](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#3104-ghrsst--l3c--multi-swath-single-sensor---subset-of-variables)
+		- [3.10.5 GHRSST – L3S – multi swath, multi sensor, one day - subset of variables](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#3105-ghrsst--l3s--multi-swath-multi-sensor-one-day---subset-of-variables)
 
 # 1. Introduction
 This document intends to present how to load IMOS NetCDF data into a MATLAB environment, and offers some suggestions about how to use the data once loaded. The starting point is running the NetCDF parser from the IMOS user code library.
@@ -185,7 +185,7 @@ file_URL = 'http://thredds.aodn.org.au/thredds/dodsC/IMOS/eMII/demos/SOOP/SOOP-T
 metadata_subset = ncParse(file_URL, 'parserOption' , 'metadata')
 ```
 
-## 2.6 Harvest a subset a set of variables
+## 2.6 Harvest a subset of variables
 
 For the big dataset such as the gridded satellite products, a subset of variable is also possible. In this example below, only the data for the temperature variable will be harvested. 
 ```matlab
