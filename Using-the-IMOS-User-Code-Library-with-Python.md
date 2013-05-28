@@ -1,7 +1,7 @@
 **Table of Contents**  
 
 - [1. Introduction](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#1-introduction)
-	- [1.1 Installation of the IMOS User Code Library (1.1 Python)](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#11-installation-of-the-imos-user-code-library-11-python)
+	- [1.1 Installation of the IMOS User Code Library (Python)](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#11-installation-of-the-imos-user-code-library-python)
 	- [1.2 Finding an IMOS NetCDF File](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#12-finding-an-imos-netcdf-file)
 - [2. General Features of the IMOS user code library](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#2-general-features-of-the-imos-user-code-library)
 	- [2.1 Output structure](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#21-output-structure)
@@ -30,7 +30,7 @@ This document intends to present how to load IMOS NetCDF data into a MATLAB envi
 
 The examples provided in this document only represent a tiny bit of the content of most of the NetCDF files. There are usually many more variables available in a NetCDF file, and therefore many other ways to display data.
 
-## 1.1 Installation of the IMOS User Code Library (1.1 Python)
+## 1.1 Installation of the IMOS User Code Library (Python)
 
 This document intends to present how to load IMOS NetCDF data into a Python environment, and offers some suggestions about how to use the data once loaded. All the examples below will use the NETCDF4 python module (http://code.google.com/p/netcdf4-python/)
 
