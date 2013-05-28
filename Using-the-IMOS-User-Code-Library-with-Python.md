@@ -1,24 +1,24 @@
-**Table of Contents**  
+**Table of Contents** 
 
 - [1. Introduction](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#1-introduction)
-	- [1.1 Installation of the IMOS User Code Library (Python)](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#11-installation-of-the-imos-user-code-library-python)
+	- [1.1 Installation of the IMOS User Code Library (Python) and required packages](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#11-installation-of-the-imos-user-code-library-python-and-required-packages)
 	- [1.2 Finding an IMOS NetCDF File](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#12-finding-an-imos-netcdf-file)
-- [2. General Features of the IMOS user code library](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#2-general-features-of-the-imos-user-code-library)
+- [2. General Features of the netCDF4 module](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#2-general-features-of-the-netcdf4-module)
 	- [2.1 Output structure](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#21-output-structure)
 	- [2.2 Discover Metadata](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#22-discover-metadata)
 	- [2.3 Discover Variables](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#23-discover-variables)
 - [3. Dataset examples – Using the NetCDF Parser for Plotting](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3-dataset-examples-–-using-the-netcdf-parser-for-plotting)
-	- [3.1 AATAMS – Animal Tagging and Monitoring -  non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#31-aatams-–-animal-tagging-and-monitoring----non-qc'd-data)
+	- [3.1 AATAMS – Animal Tagging and Monitoring -  non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#31-aatams-–-animal-tagging-and-monitoring----non-qcd-data)
 	- [3.2 ABOS – Deep Water Mooring](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#32-abos-–-deep-water-mooring)
-		- [3.2.1 Southern Ocean Time-series -  non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#321-southern-ocean-time-series----non-qc'd-data)
-	- [3.3 ACORN – Ocean Radar - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#33-acorn-–-ocean-radar---non-qc'd-data)
-	- [3.4 ANFOG – Ocean Gliders - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#34-anfog-–-ocean-gliders---qcd-good-data)
-	- [3.5 ANMN – National Mooring Network - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#35-anmn-–-national-mooring-network---qcd-good-data)
-	- [3.6 AUV – Autonomous Underwater Vehicle - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#36-auv-–-autonomous-underwater-vehicle---non-qc'd-data)
-	- [3.7 Argo – Argo Floats Program - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#37-argo-–-argo-floats-program---non-qc'd-data)
-	- [3.8 FAIMMS – Wireless Sensor Networks - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#38-faimms-–-wireless-sensor-networks---qcd-good-data)
+		- [3.2.1 Southern Ocean Time-series -  non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#321-southern-ocean-time-series----non-qcd-data)
+	- [3.3 ACORN – Ocean Radar - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#33-acorn-–-ocean-radar---non-qcd-data)
+	- [3.4 ANFOG – Ocean Gliders - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#34-anfog-–-ocean-gliders---qc'd-good-data)
+	- [3.5 ANMN – National Mooring Network - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#35-anmn-–-national-mooring-network---qc'd-good-data)
+	- [3.6 AUV – Autonomous Underwater Vehicle - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#36-auv-–-autonomous-underwater-vehicle---non-qcd-data)
+	- [3.7 Argo – Argo Floats Program - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#37-argo-–-argo-floats-program---non-qcd-data)
+	- [3.8 FAIMMS – Wireless Sensor Networks - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#38-faimms-–-wireless-sensor-networks---qc'd-good-data)
 	- [3.9 SOOP – Ship Of Opportunities](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#39-soop-–-ship-of-opportunities)
-		- [3.9.1 XBT - expandable bathythermographs - QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#391-xbt---expandable-bathythermographs---qcd-data)
+		- [3.9.1 XBT - expandable bathythermographs - QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#391-xbt---expandable-bathythermographs---qc'd-data)
 	- [3.10 SRS – Satellite Remote Sensing](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#310-srs-–-satellite-remote-sensing)
 		- [3.10.1 Bio-Optical database – Pigment data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3101-bio-optical-database-–-pigment-data)
 		- [3.10.2 Bio-Optical database – Absorption data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3102-bio-optical-database-–-absorption-data)
@@ -26,15 +26,23 @@
 		- [3.10.4 GHRSST – L3S – multi swath, multi sensor, one day 3.10.4 – Geographic subset](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3104-ghrsst-–-l3s-–-multi-swath-multi-sensor-one-day-3104-–-geographic-subset)
 
 # 1. Introduction
-This document intends to present how to load IMOS NetCDF data into a MATLAB environment, and offers some suggestions about how to use the data once loaded. The starting point is running the NetCDF parser from the IMOS user code library.
+This document intends to present how to load IMOS NetCDF data into a Python environment, and offers some suggestions about how to use the data once loaded. All the examples below will use the netCDF4 Python module [(http://code.google.com/p/netcdf4-python/)](http://code.google.com/p/netcdf4-python/)
 
 The examples provided in this document only represent a tiny bit of the content of most of the NetCDF files. There are usually many more variables available in a NetCDF file, and therefore many other ways to display data.
 
-## 1.1 Installation of the IMOS User Code Library (Python)
+## 1.1 Installation of the IMOS User Code Library (Python) and required packages
 
-This document intends to present how to load IMOS NetCDF data into a Python environment, and offers some suggestions about how to use the data once loaded. All the examples below will use the NETCDF4 python module (http://code.google.com/p/netcdf4-python/)
+Each dataset-specific example below can be found in the demos folder as a separate Python script.
 
-The examples provided in this document only represent a tiny bit of the content of most of the NetCDF files. There are usually many more variables available in a NetCDF file, and therefore many other ways to display data.
+The code library can be checked out using a Git client, or be downloaded as a zip file :
+[https://github.com/aodn/imos_user_code_library/archive/master.zip](https://github.com/aodn/imos_user_code_library/archive/master.zip)
+
+The examples rely on the following Python packages, which need to be installed:
++numpy – standard package for scientific computing in Python, provides versatile numerical array objects [(http://www.numpy.org/)](http://www.numpy.org/).
++matplotlib – for plotting [http://matplotlib.org/)](http://matplotlib.org/).
++netCDF4 – for accessing netCDF files ([http://code.google.com/p/netcdf4-python/](http://code.google.com/p/netcdf4-python/), follow the Documentation link for installation instructions).
+
+The examples below have been tested in Python 2.7.3, with numpy 1.6.1, matplotlib 1.1.1, and version 1.0.2 of netCDF4. Later versions of these packages will usually work. Earlier versions may work also.
 
 
 ## 1.2 Finding an IMOS NetCDF File
@@ -48,73 +56,108 @@ Once a NetCDF file has been chosen to work with (See [http://portalhelp.aodn.org
 
 The NetCDF file can also be downloaded to the user’s local machine using the HTTP Server option on the THREDDS options page. In this case, the user has to replace the 'Data URL' variable with the local address of the NetCDF file when using the function 'Dataset' in the following examples.
 
-# 2. General Features of the IMOS user code library
-The first step consists of parsing a NetCDF file, whether this file is available locally or remotely on an OPeNDAP server.
+# 2. General Features of the netCDF4 module
+The first step consists of opening a NetCDF file, whether this file is available locally or remotely on an OPeNDAP server.
 
 
 Type in your Python command window:
 ```python
-from imosNetCDF import *
 from netCDF4  import Dataset
 
 aatams_URL = 'http://thredds.aodn.org.au/thredds/dodsC/IMOS/eMII/demos/AATAMS/marine_mammal_ctd-tag/2009_2011_ct64_Casey_Macquarie/ct64-M746-09/IMOS_AATAMS-SATTAG_TSP_20100205T043000Z_ct64-M746-09_END-20101029T071000Z_FV00.nc'
 aatams_DATA = Dataset(aatams_URL)
 ```
+This creates a netCDF Dataset object, through which you can access all the contents of the file.
 
 ## 2.1 Output structure
-Please refer to the netCDF4 module documentation:
-['http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4-module.html'](http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4-module.html
+Please refer to the netCDF4 module documentation for a complete description of the Dataset object::
+['http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4.Dataset-class.html'](http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4.Dataset-class.html
 )
+(or type help(Dataset) at the Python prompt).
 
 ## 2.2 Discover Metadata
-In order to see all the global attributes available, type in your command window:
+In order to see all the global attributes and some other information about the file, type in your command window:
 
 ```python
-metadata = getAttNC(aatams_DATA)
+print aatams_DATA
 ```
 
 ```python
- u'abstract': u'CTD Satellite Relay Data Loggers are used to explore how marine mammal behaviour relates to their oceanic environment. Loggers developped at the University of St Andrews Sea Mammal Research Unit transmit data in near real time via the Argo satellite system',
- u'acknowledgment': u'Any users of IMOS data are required to clearly acknowledge the source of the material in the format: "Data was sourced from the Integrated Marine Observing System (IMOS) - IMOS is supported by the Australian Government through the National Collaborative Research Infrastructure Strategy (NCRIS) and the Super Science Initiative (SSI)"',
- u'author': u'Besnard, Laurent',
- u'author_email': u'laurent.besnard@utas.edu.au',
- u'body_code': u'11449',
- u'cdm_data_type': u'Trajectory',
- ...
+ root group (NETCDF3_64BIT file format): 
+    project: Integrated Marine Observing System (IMOS) 
+    conventions: IMOS-1.2 
+    date_created: 2012-09-13T07:27:03Z 
+    title: Temperature, Salinity and Depth profiles in near real time 
+    institution: AATAMS 
+    site: CTD Satellite Relay Data Logger 
+    abstract: CTD Satellite Relay Data Loggers are used to explore how marine mammal behaviour relates to their oceanic environment. Loggers developped at the University of St Andrews Sea Mammal Research Unit transmit data in near real time via the Argo satellite system 
+    source: SMRU CTD Satellite relay Data Logger on marine mammals 
+…
+    dimensions: obs, profiles 
+    variables: TIME, LATITUDE, LONGITUDE, TEMP, PRES, PSAL, parentIndex, TIME_quality_control, LATITUDE_quality_control, LONGITUDE_quality_control, TEMP_quality_control, PRES_quality_control, PSAL_quality_control 
+    groups: 
+
+```
+Global attributes in the netCDF file become attributes of the Dataset object. A list of global attribute names is returned by the ncattrs() method of the object. The standard __dict__ attribute of the object is a dictionary of all netCDF attribute names and values.
+
+```python
+# store the dataset's title in a local variable
+title_str = aatams_DATA.title
+
+# list all global attribute names
+aatams_DATA.ncattrs()
+
+# store the complete set of attributes in a dictionary (OrderedDict) object (similar to a standard Python dict, but
+# maintains the order in which items are entered)
+globalAttr = aatams_DATA.__dict__
+
+# now you can also do (same effect as first command above)
+title_str = globalAttr['title']
 ```
 
-You can attach to the python variable ' title_str ' the corresponding NetCDF metadata attribute:
-```python
-title_str = metadata['title']
-```
-
-```python
-u' Temperature, Salinity and Depth profiles in near real time'
-```
 
 ## 2.3 Discover Variables
-In order to list all the variables available in each NetCDF file,  type:
+To list all the variables available in the NetCDF file, type:
 ```python
-aatams_DATA.variables
+aatams_DATA.variables.keys()
 ```
 
 ```python
-OrderedDict([(u'TIME', <netCDF4.Variable object at 0x4561bd0>), (u'LATITUDE', <netCDF4.Variable object at 0x4561cd0>), (u'LONGITUDE', <netCDF4.Variable object at 0x4561d50>), (u'TEMP', <netCDF4.Variable object at 0x4561dd0>), (u'PRES', <netCDF4.Variable object at 0x4561e50>), (u'PSAL', <netCDF4.Variable object at 0x4561ed0>), (u'parentIndex', <netCDF4.Variable object at 0x4561f50>), (u'TIME_quality_control', <netCDF4.Variable object at 0x549f050>), (u'LATITUDE_quality_control', <netCDF4.Variable object at 0x549f0d0>), (u'LONGITUDE_quality_control', <netCDF4.Variable object at 0x549f150>), (u'TEMP_quality_control', <netCDF4.Variable object at 0x549f1d0>), (u'PRES_quality_control', <netCDF4.Variable object at 0x549f250>), (u'PSAL_quality_control', <netCDF4.Variable object at 0x549f2d0>)])
+[u'TIME', 
+ u'LATITUDE', 
+ u'LONGITUDE', 
+ u'TEMP', 
+ u'PRES', 
+ u'PSAL', 
+ u'parentIndex', 
+ u'TIME_quality_control', 
+ u'LATITUDE_quality_control', 
+ u'LONGITUDE_quality_control', 
+ u'TEMP_quality_control', 
+ u'PRES_quality_control', 
+ u'PSAL_quality_control'] 
 ```
 
-- To access the Temperature variable :
-data values
-```python
-aatams_DATA.variables['TEMP']
-```
+(The 'u' means each variable name is represented by a Unicode string.)
 
-- names of corresponding dimension variables
-```python
-aatams_DATA.variables['TEMP'].dimensions
-```
+Each variable is accessed via a Variable object, in a similar way to the  Dataset object. To access the Temperature variable :
+
 
 ```python
-(u'obs',)
+# netCDF4 Variable object
+TEMP = aatams_DATA.variables['TEMP']
+
+# now you can print the variable's attributes and other info
+print TEMP
+
+# access variable attributes, e.g. its standard_name
+TEMP.standard_name
+
+# extract the data values (as a numpy array)
+TEMP[:]
+
+# the variable's dimensions (as a tuple)
+TEMP.dimensions
 ```
 
 # 3. Dataset examples – Using the NetCDF Parser for Plotting
@@ -142,7 +185,7 @@ The Southern Ocean Time Series (SOTS) sub-facility provides high temporal resolu
 NetCDF files can be found at :
 [http://thredds.aodn.org.au/thredds/catalog/IMOS/ABOS/SOTS/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/ABOS/SOTS/catalog.html)
 
-In the example below, the netCDF4 module is used to extract temperature data from a Pulse mooring instrument and then produce a temperature time series plot.
+In the example below, the netCDF4 module is used to extract temperature data from a Pulse mooring instrument and print the abstract for the dataset. A temperature time series plot is produced using matplotlib.
 
 To paste the code in your Python environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/abos.py](https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/abos.py)
