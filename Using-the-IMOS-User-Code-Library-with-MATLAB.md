@@ -340,7 +340,7 @@ To paste the code in your MATLAB environment, please copy it from :
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/soop_xbt2.jpg)
 _Example of Sea Water Temperature Profile from XBT data_
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/MATLAB_R2011/demos/soop_xbt1.jpg)
-_Example of Sea Water Temperature Time-series Profile from XBT data with the profiles' location_
+_Example of Sea Water Temperature Time-series Profile from XBT data with the profiles location_
 
 ### 3.9.2 Sea Surface Temperature sub-facility – Bureau of Meteorology QC
 The Sea Surface Temperature (SST) sub-facility aims to enable accurate, quality controlled, SST data to be supplied in near real-time (within 24 hours) from SOOPs and research vessels in the Australian region. 
