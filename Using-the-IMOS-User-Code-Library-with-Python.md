@@ -38,9 +38,9 @@ The code library can be checked out using a Git client, or be downloaded as a zi
 [https://github.com/aodn/imos_user_code_library/archive/master.zip](https://github.com/aodn/imos_user_code_library/archive/master.zip)
 
 The examples rely on the following Python packages, which need to be installed:
-+numpy – standard package for scientific computing in Python, provides versatile numerical array objects [(http://www.numpy.org/)](http://www.numpy.org/).
-+matplotlib – for plotting [http://matplotlib.org/)](http://matplotlib.org/).
-+netCDF4 – for accessing netCDF files ([http://code.google.com/p/netcdf4-python/](http://code.google.com/p/netcdf4-python/), follow the Documentation link for installation instructions).
+* **numpy** – standard package for scientific computing in Python, provides versatile numerical array objects [(http://www.numpy.org/)](http://www.numpy.org/).
+* **matplotlib** – for plotting [http://matplotlib.org/)](http://matplotlib.org/).
+* **netCDF4** – for accessing netCDF files ([http://code.google.com/p/netcdf4-python/](http://code.google.com/p/netcdf4-python/), follow the Documentation link for installation instructions).
 
 The examples below have been tested in Python 2.7.3, with numpy 1.6.1, matplotlib 1.1.1, and version 1.0.2 of netCDF4. Later versions of these packages will usually work. Earlier versions may work also.
 
