@@ -227,7 +227,7 @@ To paste the code in your Python environment, please copy it from :
 _Example of a Sea Water Temperature profile from an Argo float_
 
 
-![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/Python/demos/Argo1jpg)
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/Python/demos/Argo1.jpg)
 _Example of a Sea Water Temperature Time-series profile from an Argo float with its location over time_
 
 ## 3.8 FAIMMS – Wireless Sensor Networks - QC'd good data
