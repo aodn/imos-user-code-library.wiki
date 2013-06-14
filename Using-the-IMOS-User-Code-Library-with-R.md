@@ -1,7 +1,7 @@
 **Table of Contents** 
 
 - [1. Introduction](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R#1-introduction)
-	- [1.1 Installation of the IMOS User Code Library (R)](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R#11-installation-of-the-imos-user-code-library-matlab)
+	- [1.1 Installation of the IMOS User Code Library (R)](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R#11-installation-of-the-imos-user-code-library-R)
 	- [1.2 Finding an IMOS NetCDF File](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R#12-finding-an-imos-netcdf-file)
 - [2. General Features of the IMOS user code library](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R#2-general-features-of-the-imos-user-code-library)
 	- [2.1 Output structure](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R#21-output-structure)
