@@ -361,7 +361,7 @@ To run those lines of commands, the ‘raster’ package needs to be installed a
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/SRS_BioOptical_absorption_all_depths.jpg)
 _Gridded plot showing the variations in the absorption coefficient of CDOM at different wavelengths and depths._
-![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/SRS_BioOptical_absorption.jpg)
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/SRS_BioOptical_absorption.jpeg)
 _Plot showing the variations in the absorption coefficient of CDOM at different wavelengths and discrete depths._
 
 ### 3.10.3 GHRSST – L3P mosaic
