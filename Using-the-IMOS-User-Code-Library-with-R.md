@@ -1,7 +1,7 @@
 **Table of Contents** 
 
 - [1. Introduction](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R#1-introduction)
-	- [1.1 Installation of the IMOS User Code Library (R)](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R#11-installation-of-the-imos-user-code-library-R)
+	- [1.1 Installation of the IMOS User Code Library (R)](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R#11-installation-of-the-imos-user-code-library-r-and-required-packages)
 	- [1.2 Finding an IMOS NetCDF File](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R#12-finding-an-imos-netcdf-file)
 - [2. General Features of the IMOS user code library](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R#2-general-features-of-the-imos-user-code-library)
 	- [2.1 Output structure](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R#21-output-structure)
@@ -96,7 +96,8 @@ Then to extract the value of an element of the ‘dataset$metadata’ list, for 
 ```R
 dataset$metadata
 title <- dataset$metadata$title
-title```
+title
+```
 
 
 ## 2.3 Discover Variables
@@ -168,7 +169,7 @@ To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/aatams.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/aatams.R)
 To run those lines of commands, the ‘aqfig’ and ‘maps’ packages need to be installed and loaded.
 
-![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/AATAMS_Temperature_all_profiles_SSSAL.jpeg.jpg)
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/AATAMS_Temperature_all_profiles_SSSAL.jpeg)
 _Profile and time series plots of sea water temperature recorded by a Southern elephant seal (tag number: ct64-M746-09). Bottom. Map showing the movements and sea surface salinity recorded during the migration of the same Southern elephant seal from Macquarie Island._
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/AATAMS_Temperature_Salinity_profile.jpg)
@@ -205,7 +206,7 @@ To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/acorn.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/acorn.R)
 To run those lines of commands, the ‘raster’ package needs to be installed and loaded.
 
-![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/ACORN_Sea_Water_Speed.jpg)
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/ACORN_Sea_Water_Speed.jpeg)
 _Gridded plot showing the velocity and direction of sea surface currents._
 
 ## 3.4 ANFOG – Ocean Gliders - QC'd good data
@@ -235,7 +236,7 @@ To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/anmn_adcp.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/anmn_adcp.R)
 To run those lines of commands, the ‘ggplot2’ package needs to be installed and loaded.
 
-![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/ANMN_Sea_Water_Velocity.jpg)
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/ANMN_Sea_Water_Velocity.jpeg)
 _Gridded plot showing the variations in sea water velocity with time at different depths, made using ADCP data._
 
 ## 3.6 AUV – Autonomous Underwater Vehicle - non QC'd data
@@ -249,7 +250,7 @@ In the example below, the ncParse function is used to extract depth, temperature
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/auv.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/auv.R)
 
-![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/AUV_Temperature_profile.jpg)
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/AUV_Temperature_profile.jpeg)
 _Time series plot of sea water temperature._
 
 ## 3.7 Argo – Argo Floats Program - non QC'd data
@@ -296,7 +297,7 @@ In the example below, the ncParse function is used to extract temperature and ti
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/faimms.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/faimms.R)
 
-![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/FAIMMS_Temperature_Time_Series.jpg)
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/FAIMMS_Temperature_Time_Series.jpeg)
 _Time series plot of sea water temperature. Only data with good quality control flags are represented._
 
 ## 3.9 SOOP – Ship Of Opportunities
@@ -312,7 +313,7 @@ To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/soop_xbt.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/soop_xbt.R)
 To run those lines of commands, the ‘raster’ package needs to be installed and loaded.
 
-![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/SOOP_XBT_Temperature_Profile.jpg)
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/SOOP_XBT_Temperature_Profile.jpeg)
 _Water temperature depth profile._
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/SOOP_XBT_Temperature_Time_Series_Profile.jpg)
 _Top. Gridded plot showing the variations in sea water temperature with time at different depths. Bottom. Trajectory of the SOOP XBT vessel._
@@ -343,7 +344,7 @@ In the example below, the ncParse function is used to extract and then plot a Ch
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/srs_BioOptical_pigment.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/srs_BioOptical_pigment.R)
 
-![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/SRS_BioOptical_pigment.jpg)
+![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/SRS_BioOptical_pigment.jpeg)
 _Chlorophyll a concentration depth profile._
 
 ### 3.10.2 Bio-Optical database – Absorption data 
