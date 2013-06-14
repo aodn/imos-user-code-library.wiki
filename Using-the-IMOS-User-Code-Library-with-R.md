@@ -283,7 +283,7 @@ In the example below, the ncParse function is used to extract and then plot all 
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/argo2.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/argo2.R)
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/Argo_Example_2.jpg)
-_Gridded plot showing the variations in sea water temperature with time at different depths. Bottom. Trajectory of Argo float ‘5900106’._
+_Top. Gridded plot showing the variations in sea water temperature with time at different depths. Bottom. Trajectory of Argo float ‘5900106’._
 
 
 ## 3.8 FAIMMS – Wireless Sensor Networks - QC'd good data
