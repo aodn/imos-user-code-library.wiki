@@ -169,7 +169,7 @@ To paste the code in your R environment, please copy it from :
 To run those lines of commands, the ‘aqfig’ and ‘maps’ packages need to be installed and loaded.
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/AATAMS_Temperature_all_profiles_SSSAL.jpeg)
-_**Top.** Profile and time series plots of sea water temperature recorded by a Southern elephant seal (tag number: ct64-M746-09). Bottom. Map showing the movements and sea surface salinity recorded during the migration of the same Southern elephant seal from Macquarie Island._
+_**Top.** Profile and time series plots of sea water temperature recorded by a Southern elephant seal (tag number: ct64-M746-09). **Bottom**. Map showing the movements and sea surface salinity recorded during the migration of the same Southern elephant seal from Macquarie Island._
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/AATAMS_Temperature_Salinity_profile.jpg)
 _Water temperature and salinity depth profiles recorded by a Southern elephant seal (tag number: ct64-M746-09)_
