@@ -45,7 +45,7 @@ The code library can be checked out using a Git client, or be downloaded as a zi
 [https://github.com/aodn/imos_user_code_library/archive/master.zip](https://github.com/aodn/imos_user_code_library/archive/master.zip)
 
 The ncdf4 package needs to be downloaded and installed in R for use of the IMOS NetCDF parser function. It can be downloaded from:
-([http://cirrus.ucsd.edu/~pierce/ncdf/](http://cirrus.ucsd.edu/~pierce/ncdf/)
+[http://cirrus.ucsd.edu/~pierce/ncdf/](http://cirrus.ucsd.edu/~pierce/ncdf/)
 
 ## 1.2 Finding an IMOS NetCDF File
 In order to find a dataset you are interested in, please refer to the portal help:
@@ -163,10 +163,9 @@ NetCDF files can be found at :
 
 In the example below, the ncParse function is used to extract temperature and salinity data. Those data are then used in conjunction with depth data to produce temperature and salinity profiles and time series plots.
 
-The R code to recreate the plots below is available from: Section_3.1_AATAMS.R. To run those lines of commands, the ‘aqfig’ and ‘maps’ packages need to be installed and loaded.
-
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/aatams.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/aatams.R)
+
 To run those lines of commands, the ‘aqfig’ and ‘maps’ packages need to be installed and loaded.
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/AATAMS_Temperature_all_profiles_SSSAL.jpeg)
@@ -204,6 +203,7 @@ In the example below, the ncParse function is used to extract longitude, latitud
 
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/acorn.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/acorn.R)
+
 To run those lines of commands, the ‘raster’ package needs to be installed and loaded.
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/ACORN_Sea_Water_Speed.jpeg)
@@ -234,6 +234,7 @@ In the example below, the ncParse function is used to extract depth, time and U 
 
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/anmn_adcp.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/anmn_adcp.R)
+
 To run those lines of commands, the ‘ggplot2’ package needs to be installed and loaded.
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/ANMN_Sea_Water_Velocity.jpeg)
@@ -267,6 +268,7 @@ In the example below, the ncParse function is used to extract and then plot temp
 
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/argo1.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/argo1.R)
+
 To run those lines of commands, the ‘maps’ package needs to be installed and loaded.
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/Argo_Trajectories.jpg)
@@ -311,6 +313,7 @@ In the example below, the ncParse function is used to extract and then plot temp
 
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/soop_xbt.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/soop_xbt.R)
+
 To run those lines of commands, the ‘raster’ package needs to be installed and loaded.
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/SOOP_XBT_Temperature_Profile.jpeg)
@@ -357,6 +360,7 @@ In the example below, we demonstrate how to use the netCDF4 module to plot (1) t
 
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/srs_BioOptical_absorption.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/srs_BioOptical_absorption.R)
+
 To run those lines of commands, the ‘raster’ package needs to be installed and loaded.
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/SRS_BioOptical_absorption_all_depths.jpg)
@@ -375,6 +379,7 @@ In the example below, the ncParse function is used to extract longitude, latitud
 **Warning** : this dataset can take a while to be loaded on your machine.
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/srs_l3p_mosaic.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/srs_l3p_mosaic.R)
+
 To run those lines of commands, the ‘raster’ and ‘maps’ packages need to be installed and loaded. Note that to reduce memory usage, only the sea surface temperature variable is harvested from the NetCDF file, and it is advised to download a copy of the NetCDF file on your local machine using the HTTP server link on the Thredds server page.
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/SRS_SST_GHRSST_L3P_mosaic.jpg)
@@ -392,6 +397,7 @@ In the example below, the ncParse function is used to extract longitude, latitud
 **Warning** : this dataset can take a while to be loaded on your machine, or create some java memory heap space errors if your machine lacks off memory.
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/srs_l3c_multi_swath.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/srs_l3c_multi_swath.R)
+
 To run those lines of commands, the ‘raster’ and ‘maps’ packages need to be installed and loaded. Note that to reduce memory usage, only the sea surface temperature variable is harvested from the NetCDF file, and it is advised to download a copy of the NetCDF file on your local machine using the HTTP server link on the Thredds server page.
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/SRS_SST_GHRSST_L3C_multi_swath.jpg)
@@ -409,6 +415,7 @@ In the example below, the ncParse function is used to extract longitude, latitud
 **Warning** : this dataset can take a while to be loaded on your machine.
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/srs_l3s_multi_swath.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/srs_l3s_multi_swath.R)
+
 To run those lines of commands, the ‘raster’ and ‘maps’ packages need to be installed and loaded. Note that to reduce memory usage, only the sea surface temperature variable is harvested from the NetCDF file, and it is advised to download a copy of the NetCDF file on your local machine using the HTTP server link on the Thredds server page.
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/SRS_SST_GHRSST_L3S_multi_swath.jpg)
