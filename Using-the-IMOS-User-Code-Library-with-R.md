@@ -169,7 +169,7 @@ To paste the code in your R environment, please copy it from :
 To run those lines of commands, the ‘aqfig’ and ‘maps’ packages need to be installed and loaded.
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/AATAMS_Temperature_all_profiles_SSSAL.jpeg)
-_Profile and time series plots of sea water temperature recorded by a Southern elephant seal (tag number: ct64-M746-09). Bottom. Map showing the movements and sea surface salinity recorded during the migration of the same Southern elephant seal from Macquarie Island._
+_**Top.** Profile and time series plots of sea water temperature recorded by a Southern elephant seal (tag number: ct64-M746-09). Bottom. Map showing the movements and sea surface salinity recorded during the migration of the same Southern elephant seal from Macquarie Island._
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/AATAMS_Temperature_Salinity_profile.jpg)
 _Water temperature and salinity depth profiles recorded by a Southern elephant seal (tag number: ct64-M746-09)_
@@ -285,7 +285,7 @@ In the example below, the ncParse function is used to extract and then plot all 
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/argo2.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/argo2.R)
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/Argo_Example_2.jpg)
-_Top. Gridded plot showing the variations in sea water temperature with time at different depths. Bottom. Trajectory of Argo float ‘5900106’._
+_**Top**. Gridded plot showing the variations in sea water temperature with time at different depths. **Bottom**. Trajectory of Argo float ‘5900106’._
 
 
 ## 3.8 FAIMMS – Wireless Sensor Networks - QC'd good data
@@ -319,7 +319,7 @@ To run those lines of commands, the ‘raster’ package needs to be installed a
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/SOOP_XBT_Temperature_Profile.jpeg)
 _Water temperature depth profile._
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/SOOP_XBT_Temperature_Time_Series_Profile.jpg)
-_Top. Gridded plot showing the variations in sea water temperature with time at different depths. Bottom. Trajectory of the SOOP XBT vessel._
+_**Top**. Gridded plot showing the variations in sea water temperature with time at different depths. **Bottom**. Trajectory of the SOOP XBT vessel._
 
 ### 3.9.2 Sea Surface Temperature sub-facility – Bureau of Meteorology QC
 The Sea Surface Temperature (SST) sub-facility aims to enable accurate, quality controlled, SST data to be supplied in near real-time (within 24 hours) from SOOPs and research vessels in the Australian region. 
@@ -332,7 +332,7 @@ In the example below, the ncParse function is used to extract and then plot temp
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/R/demos/soop_sst.R](https://github.com/aodn/imos_user_code_library/blob/master/R/demos/soop_sst.R)
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/R/demos/SOOP_SST_Transect.jpg)
-_Top. Time series plot of sea water temperature. Bottom. Trajectory of the SOOP SST vessel. Only data which ‘have passed all tests’ are represented._
+_**Top**. Time series plot of sea water temperature. **Bottom**. Trajectory of the SOOP SST vessel. Only data which ‘have passed all tests’ are represented._
 
 
 ## 3.10 SRS – Satellite Remote Sensing 
