@@ -39,7 +39,7 @@ The code library can be checked out using a Git client, or be downloaded as a zi
 
 The examples rely on the following Python packages, which need to be installed:
 * **numpy** – standard package for scientific computing in Python, provides versatile numerical array objects [(http://www.numpy.org/)](http://www.numpy.org/).
-* **matplotlib** – for plotting [http://matplotlib.org/)](http://matplotlib.org/).
+* **matplotlib** – for plotting [(http://matplotlib.org/)](http://matplotlib.org/).
 * **netCDF4** – for accessing netCDF files ([http://code.google.com/p/netcdf4-python/](http://code.google.com/p/netcdf4-python/), follow the Documentation link for installation instructions).
 
 The examples below have been tested in Python 2.7.3, with numpy 1.6.1, matplotlib 1.1.1, and version 1.0.2 of netCDF4. Later versions of these packages will usually work. Earlier versions may work also.
@@ -60,20 +60,20 @@ The NetCDF file can also be downloaded to the user’s local machine using the H
 The first step consists of opening a NetCDF file, whether this file is available locally or remotely on an OPeNDAP server.
 
 
-Type in your Python command window:
+Type in your Python command window (or script):
 ```python
 from netCDF4  import Dataset
 
 aatams_URL = 'http://thredds.aodn.org.au/thredds/dodsC/IMOS/eMII/demos/AATAMS/marine_mammal_ctd-tag/2009_2011_ct64_Casey_Macquarie/ct64-M746-09/IMOS_AATAMS-SATTAG_TSP_20100205T043000Z_ct64-M746-09_END-20101029T071000Z_FV00.nc'
 aatams_DATA = Dataset(aatams_URL)
 ```
-This creates a netCDF Dataset object, through which you can access all the contents of the file.
+This creates a netCDF `Dataset` object, through which you can access all the contents of the file.
 
 ## 2.1 Output structure
-Please refer to the netCDF4 module documentation for a complete description of the Dataset object::
+Please refer to the netCDF4 module documentation for a complete description of the `Dataset` object::
 ['http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4.Dataset-class.html'](http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4.Dataset-class.html
 )
-(or type help(Dataset) at the Python prompt).
+(or type `help(Dataset)` at the Python prompt).
 
 ## 2.2 Discover Metadata
 In order to see all the global attributes and some other information about the file, type in your command window:
@@ -81,7 +81,7 @@ In order to see all the global attributes and some other information about the f
 ```python
 print aatams_DATA
 ```
-
+The output will look something like this:
 ```python
  root group (NETCDF3_64BIT file format): 
     project: Integrated Marine Observing System (IMOS) 
@@ -98,7 +98,7 @@ print aatams_DATA
     groups: 
 
 ```
-Global attributes in the netCDF file become attributes of the Dataset object. A list of global attribute names is returned by the ncattrs() method of the object. The standard __dict__ attribute of the object is a dictionary of all netCDF attribute names and values.
+Global attributes in the netCDF file become attributes of the `Dataset` object. A list of global attribute names is returned by the `ncattrs()` method of the object. The `__dict__` attribute of the object is a dictionary of all netCDF attribute names and values.
 
 ```python
 # store the dataset's title in a local variable
@@ -121,7 +121,7 @@ To list all the variables available in the NetCDF file, type:
 ```python
 aatams_DATA.variables.keys()
 ```
-
+Output:
 ```python
 [u'TIME', 
  u'LATITUDE', 
@@ -137,10 +137,9 @@ aatams_DATA.variables.keys()
  u'PRES_quality_control', 
  u'PSAL_quality_control'] 
 ```
-
 (The 'u' means each variable name is represented by a Unicode string.)
 
-Each variable is accessed via a Variable object, in a similar way to the  Dataset object. To access the Temperature variable :
+Each variable is accessed via a `Variable` object, in a similar way to the `Dataset` object. To access the Temperature variable :
 
 
 ```python
