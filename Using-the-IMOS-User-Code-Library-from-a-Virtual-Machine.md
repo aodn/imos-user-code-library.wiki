@@ -15,7 +15,7 @@ Download the IMOS user code library virtual machine:
 
 
 ## 1.2 - Importing an Existing Virtual Machine into VirtualBox
-Please refer to:
+Double click on the imos_user_code_library.ova you have just downloaded, or please refer to:
 [http://docs.oracle.com/cd/E26217_01/E26796/html/qs-import-vm.html](http://docs.oracle.com/cd/E26217_01/E26796/html/qs-import-vm.html)
 
 ## 1.3 - Login to the virtual machine
