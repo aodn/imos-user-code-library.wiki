@@ -1,4 +1,4 @@
-**Table of Contents** 
+**Table of Contents**  
 
 - [1. Introduction](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#1-introduction)
 	- [1.1 Installation of the IMOS User Code Library (Python) and required packages](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#11-installation-of-the-imos-user-code-library-python-and-required-packages)
@@ -7,23 +7,23 @@
 	- [2.1 Output structure](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#21-output-structure)
 	- [2.2 Discover Metadata](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#22-discover-metadata)
 	- [2.3 Discover Variables](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#23-discover-variables)
-- [3. Dataset examples – Using the NetCDF Parser for Plotting](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3-dataset-examples-–-using-the-netcdf-parser-for-plotting)
-	- [3.1 AATAMS – Animal Tagging and Monitoring -  non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#31-aatams-–-animal-tagging-and-monitoring----non-qcd-data)
-	- [3.2 ABOS – Deep Water Mooring](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#32-abos-–-deep-water-mooring)
+- [3. Dataset examples](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3-dataset-examples)
+	- [3.1 AATAMS – Animal Tagging and Monitoring -  non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#31-aatams--animal-tagging-and-monitoring----non-qcd-data)
+	- [3.2 ABOS – Deep Water Moorings](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#32-abos--deep-water-moorings)
 		- [3.2.1 Southern Ocean Time-series -  non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#321-southern-ocean-time-series----non-qcd-data)
-	- [3.3 ACORN – Ocean Radar - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#33-acorn-–-ocean-radar---non-qcd-data)
-	- [3.4 ANFOG – Ocean Gliders - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#34-anfog-–-ocean-gliders---qc'd-good-data)
-	- [3.5 ANMN – National Mooring Network - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#35-anmn-–-national-mooring-network---qc'd-good-data)
-	- [3.6 AUV – Autonomous Underwater Vehicle - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#36-auv-–-autonomous-underwater-vehicle---non-qcd-data)
-	- [3.7 Argo – Argo Floats Program - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#37-argo-–-argo-floats-program---non-qcd-data)
-	- [3.8 FAIMMS – Wireless Sensor Networks - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#38-faimms-–-wireless-sensor-networks---qc'd-good-data)
-	- [3.9 SOOP – Ship Of Opportunities](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#39-soop-–-ship-of-opportunities)
-		- [3.9.1 XBT - expandable bathythermographs - QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#391-xbt---expandable-bathythermographs---qc'd-data)
-	- [3.10 SRS – Satellite Remote Sensing](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#310-srs-–-satellite-remote-sensing)
-		- [3.10.1 Bio-Optical database – Pigment data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3101-bio-optical-database-–-pigment-data)
-		- [3.10.2 Bio-Optical database – Absorption data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3102-bio-optical-database-–-absorption-data)
-		- [3.10.3 GHRSST – L3P mosaic](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3103-ghrsst-–-l3p-mosaic)
-		- [3.10.4 GHRSST – L3S – multi swath, multi sensor, one day 3.10.4 – Geographic subset](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3104-ghrsst-–-l3s-–-multi-swath-multi-sensor-one-day-3104-–-geographic-subset)
+	- [3.3 ACORN – Ocean Radar - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#33-acorn--ocean-radar---non-qcd-data)
+	- [3.4 ANFOG – Ocean Gliders - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#34-anfog--ocean-gliders---qcd-good-data)
+	- [3.5 ANMN – National Mooring Network - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#35-anmn--national-mooring-network---qcd-good-data)
+	- [3.6 AUV – Autonomous Underwater Vehicle - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#36-auv--autonomous-underwater-vehicle---non-qcd-data)
+	- [3.7 Argo – Argo Floats Program - non QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#37-argo--argo-floats-program---non-qcd-data)
+	- [3.8 FAIMMS – Wireless Sensor Networks - QC'd good data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#38-faimms--wireless-sensor-networks---qcd-good-data)
+	- [3.9 SOOP – Ships Of Opportunity](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#39-soop--ships-of-opportunity)
+		- [3.9.1 XBT - Expandable Bathythermographs - QC'd data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#391-xbt---expandable-bathythermographs---qcd-data)
+	- [3.10 SRS – Satellite Remote Sensing](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#310-srs--satellite-remote-sensing)
+		- [3.10.1 Bio-Optical database – Pigment data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3101-bio-optical-database--pigment-data)
+		- [3.10.2 Bio-Optical database – Absorption data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3102-bio-optical-database--absorption-data)
+		- [3.10.3 GHRSST – L3P mosaic](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3103-ghrsst--l3p-mosaic)
+		- [3.10.4 GHRSST – L3S – multi swath, multi sensor, one day – Geographic subset](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3104-ghrsst--l3s--multi-swath-multi-sensor-one-day---geographic-subset)
 
 # 1. Introduction
 This document intends to present how to load IMOS NetCDF data into a Python environment, and offers some suggestions about how to use the data once loaded. All the examples below will use the netCDF4 Python module [(http://code.google.com/p/netcdf4-python/)](http://code.google.com/p/netcdf4-python/)
@@ -353,7 +353,7 @@ To paste the code in your Python environment, please copy it from :
 _Example of Sea Surface Temperature plot from a L3P product centered on the GBR_
 
 
-### 3.10.4 GHRSST – L3S – multi swath, multi sensor, one day 3.10.4 – Geographic subset
+### 3.10.4 GHRSST – L3S – multi swath, multi sensor, one day – Geographic subset
 Please refer to the SRS product Help page : http://portalhelp.aodn.org.au/Portal2_help/?q=node/149
 
 NetCDF files can be found at : 
