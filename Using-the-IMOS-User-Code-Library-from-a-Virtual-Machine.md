@@ -2,8 +2,8 @@ A virtual machine (vm) is also available to test the IMOS user code library, wit
 
 The vm runs a Ubuntu 12.04 32bits version of unix, with a lightweight environment (xfce4) in order to be run even on older computers.
 
-#1 Getting started
-## 1.1 Install Virtual Box
+#1 - Getting started
+## 1.1 - Install Virtual Box
 VirtualBox is a cross-platform virtualization application, needed to launch the IMOS user code library virtual machine
 
 Please download the version related to your OS here:
@@ -14,22 +14,22 @@ Download the IMOS user code library virtual machine:
 
 
 
-## 1.2 Importing an Existing Virtual Machine into VirtualBox
+## 1.2 - Importing an Existing Virtual Machine into VirtualBox
 Please refer to:
 [http://docs.oracle.com/cd/E26217_01/E26796/html/qs-import-vm.html](http://docs.oracle.com/cd/E26217_01/E26796/html/qs-import-vm.html)
 
-## 1.3 Login to the virtual machine
+## 1.3 - Login to the virtual machine
 Start the virtual machine from Virtual Box
 Once the virtual machine is imported on virtual box, you can login with the following credentials:
 
 login : vagrant
 password : vagrant
 
-# 2 Running the IMOS examples
+# 2 - Running the IMOS examples
 The IMOS user code library is accessible from the Desktop. 
 (note that an internet connection is required)
 
-## 2.1 Python Examples
+## 2.1 - Python Examples
 For a full description of the different Python examples, please read the associated wiki page:
 [https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python)
 
@@ -39,13 +39,12 @@ To launch python examples, please go to
 You can double click on any *.py script. This will launch iPython, and display a plot of the data requested
 
 You can also run an example from your shell:
-type in your shell :
 ```bash
 cd ~/Desktop/IMOS_user_code_library/Python/demos
 python abos.py
 ```
 
-## 2.1 R Examples
+## 2.2 - R Examples
 For a full description of the different R examples, please read the associated wiki page:
 [https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R)
 
