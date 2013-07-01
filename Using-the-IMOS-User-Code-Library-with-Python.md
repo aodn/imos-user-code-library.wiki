@@ -159,7 +159,7 @@ TEMP[:]
 TEMP.dimensions
 ```
 
-# 3. Dataset examples – Using the NetCDF Parser for Plotting
+# 3. Dataset examples
 ## 3.1 AATAMS – Animal Tagging and Monitoring -  non QC'd data
 
 The Australian Animal Tagging And Monitoring System (AATAMS) is a coordinated marine animal tagging project. CTD Satellite Relay Data Loggers are used to explore how marine mammal behaviour relates to their oceanic environment.
@@ -167,7 +167,7 @@ The Australian Animal Tagging And Monitoring System (AATAMS) is a coordinated ma
 NetCDF files can be found at :
 [http://thredds.aodn.org.au/thredds/catalog/IMOS/AATAMS/marine_mammal_ctd-tag/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/AATAMS/marine_mammal_ctd-tag/catalog.html)
 
-In the example below, we demonstrate how to use the netCDF4 module to plot all the animal's dives as a single profile time-series of temperature, measured by a CTD tag.
+In the example below, we demonstrate how to plot all the animal's dives as a single profile time-series of temperature, measured by a CTD tag.
 
 To paste the code in your Python environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/aatams.py](https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/aatams.py)
@@ -175,9 +175,9 @@ To paste the code in your Python environment, please copy it from :
 _Example of a Temperature Profile Time-series from AATAMS data_
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/Python/demos/aatams2.jpg)
-Example of a Temperature profile from AATAMS data
+_Example of a Temperature profile from AATAMS data_
 
-##  3.2 ABOS – Deep Water Mooring
+##  3.2 ABOS – Deep Water Moorings
 ### 3.2.1 Southern Ocean Time-series -  non QC'd data
 The Southern Ocean Time Series (SOTS) sub-facility provides high temporal resolution observations in sub-Antarctic waters. Observations are broad and include measurements of physical, chemical and biogeochemical parameters from multiple deep-water moorings.
 
@@ -189,6 +189,7 @@ In the example below, the netCDF4 module is used to extract temperature data fro
 To paste the code in your Python environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/abos.py](https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/abos.py)
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/Python/demos/abos.jpg)
+_Temperature time-series from Pulse mooring_
 
 ## 3.3 ACORN – Ocean Radar - non QC'd data
 The Australian Coastal Ocean Radar Network (ACORN) facility comprises a coordinated network of HF radars delivering real-time, non-quality controlled and delayed-mode, quality controlled surface current data into a national archive.
@@ -201,13 +202,13 @@ Monthly aggregated files are also available in the following folders:
 monthly_gridded_1h-avg-current-map_QC
 monthly_gridded_1h-avg-current-map_non-QC
 
-In the example below, we demonstrate how to use the netCDF4 module to plot  velocity data for one time value only in a latitude / longitude grid.
+In the example below, we plot the velocity field at a given time in a latitude / longitude grid.
 
 To paste the code in your Python environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/acorn.py](https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/acorn.py)
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/Python/demos/acorn.jpg)
-_Example of a Sea Water Speed gridded data with a Velocity Field from ACORN data_
+_Example of Sea Water Speed gridded data with a velocity field from ACORN data_
 
 ## 3.4 ANFOG – Ocean Gliders - QC'd good data
 The Australian National Facility for Ocean Gliders (ANFOG), with IMOS/NCRIS funding, deploys a fleet of eight gliders around Australia.
@@ -215,12 +216,12 @@ The Australian National Facility for Ocean Gliders (ANFOG), with IMOS/NCRIS fund
 NetCDF files can be found at :
 [http://thredds.aodn.org.au/thredds/catalog/IMOS/ANFOG/seaglider/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/ANFOG/seaglider/catalog.html)
 
-In the example below, we demonstrate how to use the netCDF4 module to plot  salinity data as well as depth data in a same graph. Only the data points with a Quality Control flag greater than 1 (which means 'good data' , please refers to IMOS NetCDF User Manual for a description of the Quality Control, available at [http://imos.org.au/facility_manuals.html](http://imos.org.au/facility_manuals.html))
+In the example below, we plot the salinity and depth time-series on the same graph. We select only the data points with a Quality Control flag of 1 (which means 'good data' , please refers to IMOS NetCDF User Manual for a description of the Quality Control flags, available at [http://imos.org.au/facility_manuals.html](http://imos.org.au/facility_manuals.html))
 
 To paste the code in your Python environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/anfog.py](https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/anfog.py)
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/Python/demos/anfog.jpg)
-_Example of Sea Water Time-series taken during a SeaGlider Dive. Filtered to plot good data only_
+_Example of salinity and depth time-series from a SeaGlider deployment, filtered to plot good data only._
 
 
 ## 3.5 ANMN – National Mooring Network - QC'd good data
@@ -230,7 +231,7 @@ The Australian National Mooring Network Facility is a series of national referen
 NetCDF files can be found at :
 [http://thredds.aodn.org.au/thredds/catalog/IMOS/ANMN/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/ANMN/catalog.html)
 
-In the example below, we demonstrate how to use the netCDF4 module to plot the U current variable measured with an ADCP instrument (in Western Australia).
+In the example below, we plot the eastward current component measured with an ADCP instrument (in Western Australia).
 
 To paste the code in your Python environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/anmn_adcp.py](https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/anmn_adcp.py)
@@ -244,7 +245,7 @@ The IMOS Autonomous Underwater Vehicle (AUV) Facility operates an ocean going AU
 NetCDF files can be found at :
 [http://thredds.aodn.org.au/thredds/catalog/IMOS/AUV/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/AUV/catalog.html)
 
-In the example below, the netCDF4 module is used to extract depth, temperature, and time data and then produce a multiple time-series plot showing the variation of water temperature with depth and time during the robot’s dive. 
+In the example below, the netCDF4 module is used to extract depth, temperature, and time data and then produce a time-series plot showing the variation of water temperature and depth with time during the robot’s dive. 
 
 To paste the code in your Python environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/auv.py](https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/auv.py)
@@ -259,13 +260,14 @@ Argo floats have revolutionised our understanding of the broad scale structure o
 NetCDF files can be found at : 
 [http://thredds.aodn.org.au/thredds/catalog/IMOS/Argo/aggregated_datasets/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/Argo/aggregated_datasets/catalog.html)
 
-In the examples below, we demonstrate how to use the netCDF4 module to plot Argo data from an aggregated file ( One file per year per basin : Atlantic, Indian, Pacific North, Pacific South). 
+In the examples below, we plot Argo data from an aggregated file (one file per year per basin : Atlantic, Indian, Pacific North, Pacific South). 
 
 
 To paste the code in your Python environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/Argo.py](https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/Argo.py)
 
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/Python/demos/Argo2.jpg)
+
 _Example of a Sea Water Temperature profile from an Argo float_
 
 
@@ -278,7 +280,7 @@ The IMOS Facility for Intelligent Monitoring of Marine Systems is a sensor netwo
 NetCDF files can be found at : 
 [http://thredds.aodn.org.au/thredds/catalog/IMOS/FAIMMS/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/FAIMMS/catalog.html)
 
-In the example below, we demonstrate how to use the netCDF4 module to plot a temperature time-series. Only data points which have a flag value equal to 1 are used (which means 'good data', please refers to IMOS NetCDF User Manual for a description of the Quality Control, available at [http://imos.org.au/facility_manuals.html](http://imos.org.au/facility_manuals.html)).
+In the example below, we plot a temperature time-series using only data points with a quality control flag of 1 (which means 'good data', please refers to IMOS NetCDF User Manual for a description of the Quality Control, available at [http://imos.org.au/facility_manuals.html](http://imos.org.au/facility_manuals.html)).
 
 To paste the code in your Python environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/faimms.py](https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/faimms.py)
@@ -286,14 +288,14 @@ To paste the code in your Python environment, please copy it from :
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/Python/demos/faimms.jpg)
 _Example of a Sea Water Temperature at 5m depth on the Great Barrier Reaf from FAIMMS data_
 
-## 3.9 SOOP – Ship Of Opportunities
-### 3.9.1 XBT - expandable bathythermographs - QC'd data
-IMOS Ship of Opportunity Underway Expandable Bathythermographs (XBT) group is a research and data collection project working within the IMOS Ship of Opportunity Multi-Disciplinary Underway Network sub-facility. 
+## 3.9 SOOP – Ships Of Opportunity
+### 3.9.1 XBT - Expandable Bathythermographs - QC'd data
+IMOS Ships of Opportunity Underway Expandable Bathythermographs (XBT) group is a research and data collection project working within the IMOS Ships of Opportunity Multi-Disciplinary Underway Network sub-facility. 
 
 NetCDF files can be found at :
 [http://thredds.aodn.org.au/thredds/catalog/IMOS/SOOP/SOOP-XBT/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/SOOP/SOOP-XBT/catalog.html)
 
-In the example below, we demonstrate how to use the netCDF4 module to plot a XBT temperature profile. 
+In the example below, we first plot an individual XBT temperature profile, then plot all the profiles from a selected cruise.
 
 To paste the code in your Python environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/soop_xbt.py](https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/soop_xbt.py)
@@ -310,7 +312,7 @@ The bio-optical data base underpins the assessment of ocean colour products in t
 NetCDF files can be found at : 
 [http://thredds.aodn.org.au/thredds/catalog/IMOS/SRS/BioOptical/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/SRS/BioOptical/catalog.html)
 
-In the example below, we demonstrate how to use the netCDF4 module to plot a Chlorophyll-a  profile (High Performance Liquid Chromatography of pigments in discrete sea-water samples)
+In the example below, we plot a Chlorophyll-a  profile (from High Performance Liquid Chromatography measurements of pigments in discrete sea-water samples).
 
 To paste the code in your Python environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/srs_BioOptical_pigment.py](https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/srs_BioOptical_pigment.py)
@@ -324,7 +326,7 @@ The bio-optical data base underpins the assessment of ocean colour products in t
 NetCDF files can be found at : 
 [http://thredds.aodn.org.au/thredds/catalog/IMOS/SRS/BioOptical/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/SRS/BioOptical/catalog.html)
 
-In the example below, we demonstrate how to use the netCDF4 module to plot (1) the variation of Absorption coefficients of CDOM (gilvin) in discrete sea-water samples at different wavelengths and (2) the variation of absorption coefficients of CDOM at different wavelengths and different depths. 
+In the example below, we plot the variation of Absorption coefficients of CDOM (gilvin) in discrete sea-water samples at different wavelengths and (2) the variation of absorption coefficients of CDOM at different wavelengths and different depths. 
 
 To paste the code in your Python environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/srs_BioOptical_absorption.py](https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/srs_BioOptical_absorption.py)
@@ -341,9 +343,10 @@ Please refer to the SRS product Help page : [http://portalhelp.aodn.org.au/Porta
 NetCDF files can be found at : 
 [http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/GHRSST-SSTsubskin/](http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/GHRSST-SSTsubskin/)
 
-In the example below, we demonstrate how to use the netCDF4 module to plot the Sea Surface Temperature from a gridded data product.
+In the example below, we plot Sea Surface Temperature from a gridded data product.
 
-**Warning** : this dataset can take a while to be loaded on your machine.
+**Warning** : this dataset can take a while to be loaded on your machine. If you plan to run this script multiple times, it would be faster to download the file first, and set the `srs_L3P_URL` to the file's location on your computer (see section 1.2 above).
+
 To paste the code in your Python environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/srs_l3p.py](https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/srs_l3p.py)
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/Python/demos/srs_l3p.jpg)
@@ -356,9 +359,10 @@ Please refer to the SRS product Help page : http://portalhelp.aodn.org.au/Portal
 NetCDF files can be found at : 
 [http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/SRS-SST/L3S-01day/](http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/SRS-SST/L3S-01day/)
 
-In the example below, we demonstrate how to use the netCDF4 module to plot the Sea Surface Temperature from a gridded data product
+In the example below, we plot Sea Surface Temperature from a gridded data product
 
-**Warning** : this dataset can take a while to be loaded on your machine.
+**Warning** : this dataset can take a while to be loaded on your machine. If you plan to run this script multiple times, it would be faster to download the file first, and set the `srs_L3S_URL` to the file's location on your computer (see section 1.2 above).
+
 To paste the code in your Python environment, please copy it from :
 [https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/srs_l3s.py](https://github.com/aodn/imos_user_code_library/blob/master/Python/demos/srs_l3s.py)
 ![Illustration](https://github.com/aodn/imos_user_code_library/raw/master/Python/demos/srs_l3s.jpg)
