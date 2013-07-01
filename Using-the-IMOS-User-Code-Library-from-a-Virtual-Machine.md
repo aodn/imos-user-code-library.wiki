@@ -26,8 +26,8 @@ Once the virtual machine is imported on virtual box, you can login with the foll
 * **password** : vagrant
 
 # 2 - Running the IMOS examples
-The IMOS user code library is accessible from the Desktop. 
-(note that an internet connection is required)
+The IMOS user code library is accessible from the virtual machine desktop. 
+(an internet connection is required to launch the different examples)
 
 ## 2.1 - Python Examples
 For a full description of the different Python examples, please read the associated wiki page:
