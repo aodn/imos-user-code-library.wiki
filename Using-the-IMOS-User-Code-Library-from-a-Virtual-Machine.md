@@ -22,8 +22,8 @@ Double click on the imos_user_code_library.ova you have just downloaded, or plea
 Start the virtual machine from Virtual Box
 Once the virtual machine is imported on virtual box, you can login with the following credentials:
 
-login : vagrant
-password : vagrant
+* **login** : vagrant
+* **password** : vagrant
 
 # 2 - Running the IMOS examples
 The IMOS user code library is accessible from the Desktop. 
