@@ -34,7 +34,7 @@ For a full description of the different Python examples, please read the associa
 [https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python)
 
 To launch python examples, please go to
-~/Desktop/IMOS_user_code_library/Python/demos
+**~/Desktop/IMOS_user_code_library/Python/demos**
 
 You can double click on any *.py script. This will launch iPython, and display a plot of the data requested
 
