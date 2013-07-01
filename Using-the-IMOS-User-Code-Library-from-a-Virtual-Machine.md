@@ -1,6 +1,6 @@
 A virtual machine (vm) is also available to test the IMOS user code library, without modifying your working environment. It can be run from any OS (Windows, MacOS, Linux). All the Python and R packages are already set up in the vm and ready to go.
 
-The vm runs a Ubuntu 12.04 32bits version of unix, with a lightweight environment (xfce4) in order to be run even on older computers
+The vm runs a Ubuntu 12.04 32bits version of unix, with a lightweight environment (xfce4) in order to be run even on older computers.
 
 #1 Getting started
 ## 1.1 Install Virtual Box
@@ -30,22 +30,35 @@ The IMOS user code library is accessible from the Desktop.
 (note that an internet connection is required)
 
 ## 2.1 Python Examples
+For a full description of the different Python examples, please read the associated wiki page:
+[https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python)
+
 To launch python examples, please go to
 ~/Desktop/IMOS_user_code_library/Python/demos
 
 You can double click on any *.py script. This will launch iPython, and display a plot of the data requested
 
+You can also run an example from your shell:
+type in your shell :
+```bash
+cd ~/Desktop/IMOS_user_code_library/Python/demos
+python abos.py
+```
 
 ## 2.1 R Examples
+For a full description of the different R examples, please read the associated wiki page:
+[https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R)
+
 To launch R examples:
 Open a terminal window from the application menu (top left).
 
-type :
+type in your shell :
 ```bash
 cd ~/Desktop/IMOS_user_code_library/R/demos
 R
 ```
 
+If you are interested in visualise a dataset from the ACORN facility, type in the R console:
 ```R
 source('acorn.R')
 ```
