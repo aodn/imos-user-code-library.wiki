@@ -23,7 +23,7 @@
 		- [3.10.1 Bio-Optical database – Pigment data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3101-bio-optical-database--pigment-data)
 		- [3.10.2 Bio-Optical database – Absorption data](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3102-bio-optical-database--absorption-data)
 		- [3.10.3 GHRSST – L3P mosaic](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3103-ghrsst--l3p-mosaic)
-		- [3.10.4 GHRSST – L3S – multi swath, multi sensor, one day – Geographic subset](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3104-ghrsst--l3s--multi-swath-multi-sensor-one-day---geographic-subset)
+		- [3.10.4 GHRSST – L3S – multi swath, multi sensor, one day – Geographic subset](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python#3104-ghrsst--l3s--multi-swath-multi-sensor-one-day--geographic-subset)
 
 # 1. Introduction
 This document intends to present how to load IMOS NetCDF data into a Python environment, and offers some suggestions about how to use the data once loaded. All the examples below will use the netCDF4 Python module [(http://code.google.com/p/netcdf4-python/)](http://code.google.com/p/netcdf4-python/)
