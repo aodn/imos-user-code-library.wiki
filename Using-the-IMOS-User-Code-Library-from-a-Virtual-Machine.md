@@ -15,15 +15,17 @@ Download the IMOS user code library virtual machine:
 
 
 ## 1.2 - Importing an Existing Virtual Machine into VirtualBox
-Double click on the imos_user_code_library.ova you have just downloaded, or please refer to:
+Double click on the imos_user_code_library.ova you have just downloaded, and click on Import, or please refer to:
 [http://docs.oracle.com/cd/E26217_01/E26796/html/qs-import-vm.html](http://docs.oracle.com/cd/E26217_01/E26796/html/qs-import-vm.html)
 
 ## 1.3 - Login to the virtual machine
-Start the virtual machine from Virtual Box
-Once the virtual machine is imported on virtual box, it should autolog automatically. If a prompt appears, you can login with the following credentials:
+Once the virtual machine is imported on virtual box, start the virtual machine from Virtual Box by double clicking on the imported virtual machine, or by clicking on the 'start' button. This could take up to a minute if your machine is old.
+
+You should be auto-logged automatically. If a prompt appears, you can login with the following credentials:
 
 * **login** : vagrant
 * **password** : vagrant
+
 
 # 2 - Running the IMOS examples
 The IMOS user code library is accessible from the virtual machine desktop. 
