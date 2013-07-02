@@ -1,6 +1,6 @@
 A virtual machine (vm) is also available to test the IMOS user code library, without modifying your working environment. It can be run from any OS (Windows, MacOS, Linux). All the Python and R packages are already set up in the vm and ready to go.
 
-The vm runs a Ubuntu 12.04 32bits version of unix, with a lightweight environment (xfce4) in order to be run even on older computers.
+The vm runs a Ubuntu 12.04 32bits version of unix, with a lightweight environment (enlightenment) in order to be run even on older computers.
 
 #1 - Getting started
 ## 1.1 - Install Virtual Box
@@ -20,14 +20,14 @@ Double click on the imos_user_code_library.ova you have just downloaded, or plea
 
 ## 1.3 - Login to the virtual machine
 Start the virtual machine from Virtual Box
-Once the virtual machine is imported on virtual box, you can login with the following credentials:
+Once the virtual machine is imported on virtual box, it should autolog automatically. If a prompt appears, you can login with the following credentials:
 
 * **login** : vagrant
 * **password** : vagrant
 
 # 2 - Running the IMOS examples
 The IMOS user code library is accessible from the virtual machine desktop. 
-(an internet connection is required to launch the different examples)
+(an internet connection is required to launch the different examples. Some files can be relatively big, the fastest your connection is, the better)
 
 ## 2.1 - Python Examples
 For a full description of the different Python examples, please read the associated wiki page:
@@ -38,7 +38,7 @@ To launch python examples, please go to
 
 You can double click on any *.py script. This will launch iPython, and display a plot of the data requested
 
-You can also run an example from your shell:
+You can also run an example from your shell (to open a shell, an icon button is available on your task-bar):
 ```bash
 cd ~/Desktop/IMOS_user_code_library/Python/demos
 python abos.py
@@ -49,7 +49,7 @@ For a full description of the different R examples, please read the associated w
 [https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R)
 
 To launch R examples:
-Open a terminal window from the application menu (top left).
+Open a terminal window from the task-bar (bottom right).
 
 type in your shell :
 ```bash
