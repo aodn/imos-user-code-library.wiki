@@ -53,13 +53,13 @@ For a full description of the different R examples, please read the associated w
 To launch R examples:
 Open a terminal window from the task-bar (bottom right).
 
-type in your shell :
+Type in your VM's terminal :
 ```bash
 cd ~/Desktop/IMOS_user_code_library/R/demos
 R
 ```
 
-If you are interested in visualise a dataset from the ACORN facility, type in the R console:
+If you are interested in visualising a dataset from the ACORN facility, type in the R console:
 ```R
 source('acorn.R')
 ```
