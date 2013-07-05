@@ -9,7 +9,7 @@ VirtualBox is a cross-platform virtualization application, needed to launch the 
 Please download the version related to your OS here:
 [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
 
-Download the IMOS user code library virtual machine:
+Download the IMOS user code library virtual machine (~ 1.1 Gb):
 [http://data.aodn.org.au/IMOS/public/eMII/demos/imos_user_code_library.ova](http://data.aodn.org.au/IMOS/public/eMII/demos/imos_user_code_library.ova)
 
 
@@ -19,7 +19,7 @@ Double click on the imos_user_code_library.ova you have just downloaded, and cli
 [http://docs.oracle.com/cd/E26217_01/E26796/html/qs-import-vm.html](http://docs.oracle.com/cd/E26217_01/E26796/html/qs-import-vm.html)
 
 ## 1.3 - Login to the virtual machine
-Once the virtual machine is imported on virtual box, start the virtual machine from Virtual Box by double clicking on the imported virtual machine, or by clicking on the 'start' button. This could take up to a minute if your machine is old.
+Once the virtual machine is imported on virtual box, start the virtual machine from Virtual Box by double clicking on the imported virtual machine, or by clicking on the 'start' button. This could take up to a minute depending on your machine.
 
 You should be auto-logged automatically. If a prompt appears, you can login with the following credentials:
 
@@ -29,7 +29,7 @@ You should be auto-logged automatically. If a prompt appears, you can login with
 
 # 2 - Running the IMOS examples
 The IMOS user code library is accessible from the virtual machine desktop. 
-(an internet connection is required to launch the different examples. Some files can be relatively big, the fastest your connection is, the better)
+(an internet connection is required to launch the different examples. Some files can be relatively large, the faster your connection is, the better)
 
 ## 2.1 - Python Examples
 For a full description of the different Python examples, please read the associated wiki page:
