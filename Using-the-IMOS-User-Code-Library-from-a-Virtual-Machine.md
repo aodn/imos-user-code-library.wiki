@@ -10,7 +10,7 @@ Please download the version related to your OS here:
 [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
 
 Download the IMOS user code library virtual machine (~ 1.1 Gb):
-[http://data.aodn.org.au/IMOS/public/eMII/demos/imos_user_code_library.ova](http://data.aodn.org.au/IMOS/public/eMII/demos/imos_user_code_library.ova)
+[http://data.aodn.org.au/IMOS/public/eMII/demos/imos-user-code-library.ova](http://data.aodn.org.au/IMOS/public/eMII/demos/imos_user_code_library.ova)
 
 
 
@@ -28,12 +28,12 @@ You should be auto-logged automatically. If a prompt appears, you can login with
 
 
 # 2 - Running the IMOS examples
-The IMOS user code library is accessible from the virtual machine desktop. 
+The IMOS user code library is accessible from the virtual machine desktop.
 (an internet connection is required to launch the different examples. Some files can be relatively large, the faster your connection is, the better)
 
 ## 2.1 - Python Examples
 For a full description of the different Python examples, please read the associated wiki page:
-[https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-Python)
+[https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-Python](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-Python)
 
 To launch python examples, please go to
 **~/Desktop/IMOS_user_code_library/Python/demos**
@@ -48,7 +48,7 @@ python abos.py
 
 ## 2.2 - R Examples
 For a full description of the different R examples, please read the associated wiki page:
-[https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R](https://github.com/aodn/imos_user_code_library/wiki/Using-the-IMOS-User-Code-Library-with-R)
+[https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-R](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-R)
 
 To launch R examples:
 Open a terminal window from the task-bar (bottom right).
