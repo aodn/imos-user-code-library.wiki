@@ -45,11 +45,11 @@ The IMOS User Code Library for MATLAB can be downloaded from:
 It can be checked out using a Git client,  or be downloaded as a zip file :
 [https://github.com/aodn/imos-user-code-library/archive/master.zip](https://github.com/aodn/imos-user-code-library/archive/master.zip)
 
-A tertiary toolbox, nctooblox,  needs to be installed. Please follow the description available at (http://code.google.com/p/nctoolbox/](http://code.google.com/p/nctoolbox).
+A tertiary toolbox, nctooblox,  needs to be installed. Please follow the description available at [http://code.google.com/p/nctoolbox/](http://code.google.com/p/nctoolbox).
 
 ## 1.2 Finding an IMOS NetCDF File
 In order to find a dataset you are interested in, please refer to the portal help:
-[http://portalhelp.aodn.org.au/Portal2_help/](http://portalhelp.aodn.org.au/Portal2_help/) . A HOWTO has been written to help any user in his way to find an IMOS NetCDF file.
+[http://help.aodn.org.au/help/?q=node/6](http://help.aodn.org.au/help/?q=node/6) . A HOWTO has been written to help any user to find an IMOS NetCDF file.
 
 For users who are already familiar with IMOS facilities and datasets, IMOS NetCDF files are also directly accessible via an OPeNDAP catalog at :
 [http://thredds.aodn.org.au/thredds/catalog/IMOS/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/catalog.html)
