@@ -338,7 +338,7 @@ _Example of Absorption Data plot from the BioOptical database dataset_
 _Example of Absorption Data at different depth from the BioOptical database dataset_
 
 ### 3.10.3 GHRSST – L3P mosaic
-Please refer to the SRS product Help page : [http://portalhelp.aodn.org.au/Portal2_help/?q=node/149](http://portalhelp.aodn.org.au/Portal2_help/?q=node/149)
+Please refer to the SRS product Help page : [http://help.aodn.org.au/help/?q=node/67](http://help.aodn.org.au/help/?q=node/67)
 
 NetCDF files can be found at :
 [http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/GHRSST-SSTsubskin/](http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/GHRSST-SSTsubskin/)
@@ -354,7 +354,7 @@ _Example of Sea Surface Temperature plot from a L3P product centered on the GBR_
 
 
 ### 3.10.4 GHRSST – L3S – multi swath, multi sensor, one day – Geographic subset
-Please refer to the SRS product Help page : http://portalhelp.aodn.org.au/Portal2_help/?q=node/149
+Please refer to the SRS product Help page : http://help.aodn.org.au/help/?q=node/67
 
 NetCDF files can be found at :
 [http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/SRS-SST/L3S-01day/](http://thredds.aodn.org.au/thredds/dodsC/IMOS/SRS/SRS-SST/L3S-01day/)
