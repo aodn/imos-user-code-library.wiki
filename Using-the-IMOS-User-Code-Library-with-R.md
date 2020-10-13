@@ -12,7 +12,7 @@
 	- [2.6 Harvest a subset of variables](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-R#26-harvest-a-subset-of-variables)
 - [3. Dataset examples – Using the NetCDF Parser for Plotting](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-R#3-dataset-examples--using-the-netcdf-parser-for-plotting)
 	- [3.1 AATAMS – Animal Tagging and Monitoring -  non QC'd data](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-R#31-aatams--animal-tagging-and-monitoring----non-qcd-data)
-	- [3.2 ABOS – Deep Water Mooring](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-R#32-abos--deep-water-mooring)
+	- [3.2 DWM – Deep Water Mooring](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-R#32-dwm--deep-water-mooring)
 		- [3.2.1 Southern Ocean Time-series -  non QC'd data](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-R#321-southern-ocean-time-series----non-qcd-data)
 	- [3.3 ACORN – Ocean Radar - non QC'd data](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-R#33-acorn--ocean-radar---non-qcd-data)
 	- [3.4 ANFOG – Ocean Gliders - QC'd good data](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-R#34-anfog--ocean-gliders---qcd-good-data)
@@ -175,18 +175,18 @@ _**Top.** Profile and time series plots of sea water temperature recorded by a S
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/AATAMS_Temperature_Salinity_profile.jpg)
 _Water temperature and salinity depth profiles recorded by a Southern elephant seal (tag number: ct64-M746-09)_
 
-##  3.2 ABOS – Deep Water Mooring
+##  3.2 DWM – Deep Water Mooring
 ### 3.2.1 Southern Ocean Time-series -  non QC'd data
 The Southern Ocean Time Series (SOTS) sub-facility provides high temporal resolution observations in sub-Antarctic waters. Observations are broad and include measurements of physical, chemical and biogeochemical parameters from multiple deep-water moorings.
 
 NetCDF files can be found at :
-[http://thredds.aodn.org.au/thredds/catalog/IMOS/ABOS/SOTS/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/ABOS/SOTS/catalog.html)
+[http://thredds.aodn.org.au/thredds/catalog/IMOS/DWM/SOTS/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/DWM/SOTS/catalog.html)
 
 In the example below, the ncParse function is used to extract temperature data from a Pulse mooring instrument and then produce a temperature time series plot.
 
 To paste the code in your R environment, please copy it from :
-[https://github.com/aodn/imos-user-code-library/blob/master/R/demos/abos.R](https://github.com/aodn/imos-user-code-library/blob/master/R/demos/abos.R)
-![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/ABOS_Temperature_Time_Series.jpg)
+[https://github.com/aodn/imos-user-code-library/blob/master/R/demos/dwm.R](https://github.com/aodn/imos-user-code-library/blob/master/R/demos/dwm.R)
+![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/DWM_Temperature_Time_Series.jpg)
 _Time series plot of sea water temperature._
 
 ## 3.3 ACORN – Ocean Radar - non QC'd data
