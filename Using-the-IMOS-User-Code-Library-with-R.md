@@ -170,9 +170,11 @@ To paste the code in your R environment, please copy it from :
 To run those lines of commands, the ‘aqfig’ and ‘maps’ packages need to be installed and loaded.
 
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/AATAMS_Temperature_all_profiles_SSSAL.jpeg)
+
 _**Top.** Profile and time series plots of sea water temperature recorded by a Southern elephant seal (tag number: ct64-M746-09). **Bottom**. Map showing the movements and sea surface salinity recorded during the migration of the same Southern elephant seal from Macquarie Island._
 
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/AATAMS_Temperature_Salinity_profile.jpg)
+
 _Water temperature and salinity depth profiles recorded by a Southern elephant seal (tag number: ct64-M746-09)_
 
 ##  3.2 DWM – Deep Water Mooring
@@ -187,6 +189,7 @@ In the example below, the ncParse function is used to extract temperature data f
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos-user-code-library/blob/master/R/demos/dwm.R](https://github.com/aodn/imos-user-code-library/blob/master/R/demos/dwm.R)
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/DWM_Temperature_Time_Series.jpg)
+
 _Time series plot of sea water temperature._
 
 ## 3.3 ACORN – Ocean Radar - non QC'd data
@@ -208,6 +211,7 @@ To paste the code in your R environment, please copy it from :
 To run those lines of commands, the ‘raster’ package needs to be installed and loaded.
 
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/ACORN_Sea_Water_Speed.jpeg)
+
 _Gridded plot showing the velocity and direction of sea surface currents._
 
 ## 3.4 ANFOG – Ocean Gliders - QC'd good data
@@ -221,6 +225,7 @@ In the example below, the ncParse function is used to extract depth, salinity, a
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos-user-code-library/blob/master/R/demos/anfog.R](https://github.com/aodn/imos-user-code-library/blob/master/R/demos/anfog.R)
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/ANFOG_Salinity_profiles.jpg)
+
 _Time series plot of sea water salinity. Only data with good quality control flags are represented._
 
 
@@ -239,6 +244,7 @@ To paste the code in your R environment, please copy it from :
 To run those lines of commands, the ‘ggplot2’ package needs to be installed and loaded.
 
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/ANMN_Sea_Water_Velocity.jpeg)
+
 _Gridded plot showing the variations in sea water velocity with time at different depths, made using ADCP data._
 
 ## 3.6 AUV – Autonomous Underwater Vehicle - non QC'd data
@@ -253,6 +259,7 @@ To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos-user-code-library/blob/master/R/demos/auv.R](https://github.com/aodn/imos-user-code-library/blob/master/R/demos/auv.R)
 
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/AUV_Temperature_profile.jpeg)
+
 _Time series plot of sea water temperature._
 
 ## 3.7 Argo – Argo Floats Program - non QC'd data
@@ -273,9 +280,11 @@ To paste the code in your R environment, please copy it from :
 To run those lines of commands, the ‘maps’ package needs to be installed and loaded.
 
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/Argo_Trajectories.jpg)
+
 _Locations of all Argo floats deployed in the South Pacific ocean in 2002._
 
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/Argo_Temperature_Salinity_profiles.jpg)
+
 _Water temperature and salinity depth profiles made using Argo float ‘5900105’ data._
 
 
@@ -286,6 +295,7 @@ In the example below, the ncParse function is used to extract and then plot all 
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos-user-code-library/blob/master/R/demos/argo2.R](https://github.com/aodn/imos-user-code-library/blob/master/R/demos/argo2.R)
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/Argo_Example_2.jpg)
+
 _**Top**. Gridded plot showing the variations in sea water temperature with time at different depths. **Bottom**. Trajectory of Argo float ‘5900106’._
 
 
@@ -301,6 +311,7 @@ To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos-user-code-library/blob/master/R/demos/faimms.R](https://github.com/aodn/imos-user-code-library/blob/master/R/demos/faimms.R)
 
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/FAIMMS_Temperature_Time_Series.jpeg)
+
 _Time series plot of sea water temperature. Only data with good quality control flags are represented._
 
 ## 3.9 SOOP – Ship Of Opportunities
@@ -318,8 +329,11 @@ To paste the code in your R environment, please copy it from :
 To run those lines of commands, the ‘raster’ package needs to be installed and loaded.
 
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/SOOP_XBT_Temperature_Profile.jpeg)
+
 _Water temperature depth profile._
+
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/SOOP_XBT_Temperature_Time_Series_Profile.jpg)
+
 _**Top**. Gridded plot showing the variations in sea water temperature with time at different depths. **Bottom**. Trajectory of the SOOP XBT vessel._
 
 ### 3.9.2 Sea Surface Temperature sub-facility – Bureau of Meteorology QC
@@ -333,6 +347,7 @@ In the example below, the ncParse function is used to extract and then plot temp
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos-user-code-library/blob/master/R/demos/soop_sst.R](https://github.com/aodn/imos-user-code-library/blob/master/R/demos/soop_sst.R)
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/SOOP_SST_Transect.jpg)
+
 _**Top**. Time series plot of sea water temperature. **Bottom**. Trajectory of the SOOP SST vessel. Only data which ‘have passed all tests’ are represented._
 
 
@@ -349,6 +364,7 @@ To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos-user-code-library/blob/master/R/demos/srs_BioOptical_pigment.R](https://github.com/aodn/imos-user-code-library/blob/master/R/demos/srs_BioOptical_pigment.R)
 
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/SRS_BioOptical_pigment.jpeg)
+
 _Chlorophyll a concentration depth profile._
 
 ### 3.10.2 Bio-Optical database – Absorption data
@@ -365,8 +381,10 @@ To paste the code in your R environment, please copy it from :
 To run those lines of commands, the ‘raster’ package needs to be installed and loaded.
 
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/SRS_BioOptical_absorption_all_depths.jpg)
+
 _Gridded plot showing the variations in the absorption coefficient of CDOM at different wavelengths and depths._
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/SRS_BioOptical_absorption.jpeg)
+
 _Plot showing the variations in the absorption coefficient of CDOM at different wavelengths and discrete depths._
 
 ### 3.10.3 GHRSST – L3P mosaic
@@ -377,13 +395,14 @@ NetCDF files can be found at :
 
 In the example below, the ncParse function is used to extract longitude, latitude, and sea surface temperature data for a single time value and then produce a raster plot of sea surface temperature on a longitude/latitude grid.
 
-**Warning** : this dataset can take a while to be loaded on your machine.
+**Warning**: this dataset can take a while to be loaded on your machine.
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos-user-code-library/blob/master/R/demos/srs_l3p_mosaic.R](https://github.com/aodn/imos-user-code-library/blob/master/R/demos/srs_l3p_mosaic.R)
 
 To run those lines of commands, the ‘raster’ and ‘maps’ packages need to be installed and loaded. Note that to reduce memory usage, only the sea surface temperature variable is harvested from the NetCDF file, and it is advised to download a copy of the NetCDF file on your local machine using the HTTP server link on the Thredds server page.
 
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/SRS_SST_GHRSST_L3P_mosaic.jpg)
+
 _Gridded plot showing the variations in sea surface temperature with latitude and longitude._
 
 
@@ -395,13 +414,14 @@ NetCDF files can be found at :
 
 In the example below, the ncParse function is used to extract longitude, latitude, and sea surface temperature data for a single time value and then produce a raster plot of sea surface temperature on a longitude/latitude grid.
 
-**Warning** : this dataset can take a while to be loaded on your machine, or create some java memory heap space errors if your machine lacks off memory.
+**Warning**: this dataset can take a while to be loaded on your machine, or create some java memory heap space errors if your machine lacks off memory.
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos-user-code-library/blob/master/R/demos/srs_l3c_multi_swath.R](https://github.com/aodn/imos-user-code-library/blob/master/R/demos/srs_l3c_multi_swath.R)
 
 To run those lines of commands, the ‘raster’ and ‘maps’ packages need to be installed and loaded. Note that to reduce memory usage, only the sea surface temperature variable is harvested from the NetCDF file, and it is advised to download a copy of the NetCDF file on your local machine using the HTTP server link on the Thredds server page.
 
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/SRS_SST_GHRSST_L3C_multi_swath.jpg)
+
 _Example of Sea Surface Temperature plot from a L3C product_
 
 
@@ -413,11 +433,12 @@ NetCDF files can be found at :
 
 In the example below, the ncParse function is used to extract longitude, latitude, and sea surface temperature data for a single time value and then produce a raster plot of sea surface temperature on a longitude/latitude grid.
 
-**Warning** : this dataset can take a while to be loaded on your machine.
+**Warning**: this dataset can take a while to be loaded on your machine.
 To paste the code in your R environment, please copy it from :
 [https://github.com/aodn/imos-user-code-library/blob/master/R/demos/srs_l3s_multi_swath.R](https://github.com/aodn/imos-user-code-library/blob/master/R/demos/srs_l3s_multi_swath.R)
 
 To run those lines of commands, the ‘raster’ and ‘maps’ packages need to be installed and loaded. Note that to reduce memory usage, only the sea surface temperature variable is harvested from the NetCDF file, and it is advised to download a copy of the NetCDF file on your local machine using the HTTP server link on the Thredds server page.
 
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/R/demos/SRS_SST_GHRSST_L3S_multi_swath.jpg)
+
 _Example of Sea Surface Temperature plot from a L3S product_
