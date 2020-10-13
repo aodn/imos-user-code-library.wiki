@@ -43,7 +43,7 @@ You can double click on any *.py script. This will launch iPython, and display a
 You can also run an example from your shell (to open a shell, an icon button is available on your task-bar):
 ```bash
 cd ~/Desktop/IMOS_user_code_library/Python/demos
-python abos.py
+python dwm.py
 ```
 
 ## 2.2 - R Examples
