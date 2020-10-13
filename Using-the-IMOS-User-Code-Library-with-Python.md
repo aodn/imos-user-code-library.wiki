@@ -174,7 +174,7 @@ To paste the code in your Python environment, please copy it from :
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/Python/demos/aatams1.jpg)
 _Example of a Temperature Profile Time-series from AATAMS data_
 
-![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/Python/demos/aatams2.jpg)
+![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/Python/demos/aatams2.jpg)     
 _Example of a Temperature profile from AATAMS data_
 
 ##  3.2 DWM – Deep Water Moorings
@@ -188,7 +188,7 @@ In the example below, the netCDF4 module is used to extract temperature data fro
 
 To paste the code in your Python environment, please copy it from :
 [https://github.com/aodn/imos-user-code-library/blob/master/Python/demos/dwm.py](https://github.com/aodn/imos-user-code-library/blob/master/Python/demos/dwm.py)
-![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/Python/demos/dwm.jpg)
+![Illustration](https://user-images.githubusercontent.com/68037383/95819648-3dd90e00-0d72-11eb-8d1b-b166df6534a9.jpg)    
 _Temperature time-series from Pulse mooring_
 
 ## 3.3 ACORN – Ocean Radar - non QC'd data
