@@ -12,7 +12,7 @@
 	- [2.6 Harvest a subset of variables](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#26-harvest-a-subset-of-variables)
 - [3. Dataset examples – Using the NetCDF Parser for Plotting](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#3-dataset-examples--using-the-netcdf-parser-for-plotting)
 	- [3.1 AATAMS – Animal Tagging and Monitoring -  non QC'd data](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#31-aatams--animal-tagging-and-monitoring----non-qcd-data)
-	- [3.2 ABOS – Deep Water Mooring](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#32-abos--deep-water-mooring)
+	- [3.2 DWM – Deep Water Mooring](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#32-dwm--deep-water-mooring)
 		- [3.2.1 Southern Ocean Time-series -  non QC'd data](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#321-southern-ocean-time-series----non-qcd-data)
 	- [3.3 ACORN – Ocean Radar - non QC'd data](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#33-acorn--ocean-radar---non-qcd-data)
 	- [3.4 ANFOG – Ocean Gliders - QC'd good data](https://github.com/aodn/imos-user-code-library/wiki/Using-the-IMOS-User-Code-Library-with-MATLAB#34-anfog--ocean-gliders---qcd-good-data)
@@ -212,18 +212,18 @@ _Example of a Temperature Profile Time-series from AATAMS data_
 ![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/MATLAB_R2011/demos/aatams1.jpg)
 Example of a Temperature profile from AATAMS data
 
-##  3.2 ABOS – Deep Water Mooring
+##  3.2 DWM – Deep Water Mooring
 ### 3.2.1 Southern Ocean Time-series -  non QC'd data
 The Southern Ocean Time Series (SOTS) sub-facility provides high temporal resolution observations in sub-Antarctic waters. Observations are broad and include measurements of physical, chemical and biogeochemical parameters from multiple deep-water moorings.
 
 NetCDF files can be found at :
-[http://thredds.aodn.org.au/thredds/catalog/IMOS/ABOS/SOTS/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/ABOS/SOTS/catalog.html)
+[http://thredds.aodn.org.au/thredds/catalog/IMOS/DWM/SOTS/catalog.html](http://thredds.aodn.org.au/thredds/catalog/IMOS/DWM/SOTS/catalog.html)
 
 In the example below, the ncParse function is used to extract temperature data from a Pulse mooring instrument and then produce a temperature time series plot.
 
 To paste the code in your MATLAB environment, please copy it from :
-[https://github.com/aodn/imos-user-code-library/blob/master/MATLAB_R2011/demos/abos.m](https://github.com/aodn/imos-user-code-library/blob/master/MATLAB_R2011/demos/abos.m)
-![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/MATLAB_R2011/demos/abos.jpg)
+[https://github.com/aodn/imos-user-code-library/blob/master/MATLAB_R2011/demos/dwm.m](https://github.com/aodn/imos-user-code-library/blob/master/MATLAB_R2011/demos/dwm.m)
+![Illustration](https://github.com/aodn/imos-user-code-library/raw/master/MATLAB_R2011/demos/dwm.jpg)
 
 ## 3.3 ACORN – Ocean Radar - non QC'd data
 The Australian Coastal Ocean Radar Network (ACORN) facility comprises a coordinated network of HF radars delivering real-time, non-quality controlled and delayed-mode, quality controlled surface current data into a national archive.
